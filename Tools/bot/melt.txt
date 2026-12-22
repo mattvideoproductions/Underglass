@@ -1,0 +1,22 @@
+exec r.ScreenPercentage 60
+wait 3
+tele -2700 0 60
+size 1.6
+wait 1
+down Q
+wait 1.2
+view 0 -10 160
+wait 1
+shot flat_near
+view 90 -4 120
+wait .6
+shot flat_low
+view 200 -50 200
+wait .6
+shot flat_top
+up Q
+wait 1
+view 0 -14 700
+wait .5
+shot round
+quit

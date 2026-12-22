@@ -1,0 +1,57 @@
+exec r.DynamicRes.MaxScreenPercentage 66.7
+exec r.DynamicRes.MinScreenPercentage 46
+exec r.DynamicRes.FrameTimeBudget 15.6
+exec r.DynamicRes.OperationMode 2
+wait 4
+view 5 -12 500
+down W
+perf
+wait 6
+perfend bench1
+up W
+tele 1800 -1750 -2650
+view -90 -10 620
+wait 1
+down W
+perf
+wait 5
+perfend village1
+up W
+tele 5500 300 800
+view 200 -10 620
+wait 1
+perf
+wait 5
+perfend terrace1
+tele -4300 900 -2700
+view 90 -8 620
+wait 1
+perf
+wait 5
+perfend floor1
+shot p_floor
+tele -900 -300 -2700
+view 20 -8 560
+wait 1
+perf
+wait 5
+perfend under1
+tele -1300 200 120
+view 5 -12 500
+wait 1
+shot p_bench
+down W
+perf
+wait 6
+perfend bench2
+up W
+tele 1800 -1750 -2650
+view -90 -10 620
+wait 1
+shot p_village
+down W
+perf
+wait 5
+perfend village2
+up W
+quit

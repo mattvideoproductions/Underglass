@@ -1,0 +1,70 @@
+# landings, a wall, tears and a leap, for looking at the liquid. Real keys; tele only sets the scene
+exec r.ScreenPercentage 85
+wait 3
+tele -2750 100 760
+view 20 -14 620
+rec goo
+wait .55
+shot g_land1
+wait .06
+shot g_land2
+wait .08
+shot g_land3
+wait .25
+shot g_land4
+wait 1.5
+shot g_rest
+down W
+wait .9
+shot g_roll
+down LeftShift
+wait .5
+up LeftShift
+tap SpaceBar .1
+wait .35
+shot g_air1
+wait .4
+shot g_air2
+wait .5
+shot g_hop
+wait .6
+up W
+wait .6
+# behind a pot
+tele -1150 -300 90
+view -5 -16 620
+wait .8
+shot g_pot
+down W
+wait 1.2
+up W
+wait .4
+shot g_pot2
+# soil and mushrooms
+tele 30 -110 90
+view -2 -18 640
+wait .5
+down W
+wait .45
+tap SpaceBar .05
+wait 1.1
+shot g_soil
+up W
+wait 1
+shot g_soil2
+down E
+wait 1
+up E
+down S
+wait .3
+shot g_tear
+wait .6
+up S
+shot g_end
+expect clear 97
+expect liquid 400
+expect threads 0
+expect liquidms 0
+expect buried 0
+stoprec
+quit

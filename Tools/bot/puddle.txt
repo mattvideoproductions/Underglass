@@ -1,0 +1,26 @@
+wait 3
+tele -4100 1500 -2720
+view 250 -14 420
+wait 2
+down Q
+wait .35
+shot 1
+wait 1.2
+shot 2
+down W
+wait 1
+shot 3
+up W
+up Q
+wait .3
+shot 4
+wait 1
+size 1.7
+wait 2
+down Q
+wait 1.5
+shot 5
+view 250 -45 520
+wait 1
+shot 6
+quit

@@ -1,0 +1,40 @@
+ui 1
+page 0
+wait 3
+shot 01_title
+tap Down
+wait .4
+tap Enter
+wait .8
+shot 02_settings
+tap Escape
+wait .5
+tap Enter
+wait 4
+shot 03_hint
+rec tour
+wait 24
+shot 04_goal
+wait 1
+stoprec
+tap Escape
+wait .8
+shot 05_pause
+tap Escape
+wait 1
+down RightMouseButton
+wait .8
+shot 06_aim
+up RightMouseButton
+essence 1
+wait 1
+shot 07_honey
+down Tab
+wait 1
+complete 0
+wait 3
+shot 08_story
+wait 10
+shot 09_after
+expect done0 1 1
+quit

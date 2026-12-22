@@ -1,0 +1,51 @@
+exec r.ScreenPercentage 80
+wait 3
+leafclear
+leafspawn -2150 0 6 160 0.95
+leafspawn -2100 420 6 20 1.0
+leafspawn -2100 -420 6 -70 1.0
+size 1
+tele -2550 0 70
+view 0 -30 430
+wait 2
+cam -24.0 0 2.1 0 -37 42 3.2
+wait 1
+shot 01_close
+cam -21.5 2.2 1.3 -90 -26 40 2.5
+wait .6
+shot 01b_side
+cam -24.0 0 2.1 0 -37 42 3.2
+down W
+wait .45
+shot 02_on
+wait .25
+up W
+wait 1
+tele -1700 0 80
+wait 1.5
+shot 03_after1
+leafdump
+tele -2550 0 70
+wait 1
+down W
+wait .7
+up W
+wait .5
+tele -1700 0 80
+wait 1
+shot 04_after2
+leafdump
+tele -2550 0 70
+wait 1
+down W
+wait .7
+up W
+wait .5
+tele -1700 0 80
+wait 1
+shot 05_after3
+leafdump
+cam -21.5 2.2 1.3 -90 -26 40 2.5
+wait 1
+shot 06_side
+quit

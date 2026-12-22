@@ -1,0 +1,19 @@
+# the game is held at 28 fps for two seconds with goo flying, then let go: it must be quick again within a second
+exec r.VSync 0
+exec t.MaxFPS 0
+exec r.ScreenPercentage 83
+wait 2
+realtime 1
+tele -900 -500 -2740
+view 90 -14 500
+down W
+wait 2
+exec t.MaxFPS 28
+wait 2
+exec t.MaxFPS 0
+wait 1
+perf
+wait 3
+perfend after
+up W
+quit

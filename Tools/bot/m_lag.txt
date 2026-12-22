@@ -1,0 +1,29 @@
+exec r.VSync 0
+exec t.MaxFPS 0
+exec r.ScreenPercentage 100
+wait 3
+size 1
+tele 1400 900 -2700
+view 200 -12 620
+foes_cent 1000 700 -2795 0
+wait 2
+perf
+down W
+wait 6
+up W
+perfend cent
+shot cent
+exec ProfileGPU
+wait 1
+exec stat dumpave -num=60 -ms=.5
+wait 2
+tele 0 0 -1700
+view 0 -12 620
+wait 1.5
+perf
+down W
+wait 6
+up W
+perfend shelf
+shot shelf
+quit

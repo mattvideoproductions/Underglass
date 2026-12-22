@@ -1,0 +1,16 @@
+# the beetle's entrance: is he in the picture. And ice in sun
+exec r.ScreenPercentage 100
+wait 2
+tele -900 -150 90
+view 0 -14 420
+wait 1.5
+essence 2
+wait 1.6
+shot ice_sun
+essence 0
+tele -3900 -100 -2740
+view 180 -12 460
+rec intro
+wait 7
+stoprec
+quit

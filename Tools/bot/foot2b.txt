@@ -1,0 +1,59 @@
+# goal 2 on foot: bench, leaf bridge, books leaned up the shelves, mint frost, onto the bell
+exec r.ScreenPercentage 40
+ui 1
+wait 3
+tele 2300 -300 80
+complete 0
+wait 14
+ltwalk -1700 -2900 5
+expect ltthere 1 5.5
+ltwalk -1100 -2880 5
+expect ltthere 1 5.5
+ltwalk -170 -2700 5
+expect ltthere 1 5.5
+ltwalk -170 -1250 6
+expect ltthere 1 7.5
+shot vb_books
+probe z
+view 0 -8 620
+ltwalk 700 -1250 8
+wait 2
+shot vc_climb
+expect ltthere 1 8.5
+probe z
+ltwalk 1960 -1250 12
+expect ltthere 1 12.5
+wait .4
+shot vd_top
+probe x
+probe y
+probe z
+ltwalk 1960 -1700 5
+expect ltthere 1 5.5
+ltwalk 2100 -2560 5
+wait 6
+probe y
+cam 56 -12 26 30 -20 40 60
+wait .3
+shot ve_shelf
+nocam
+wait .3
+shot vf_mint
+probe x
+probe z
+view 180 -10 620
+wait .6
+down RightMouseButton
+wait .3
+aim 1
+wait .4
+shot vg_aim
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+expect done1 1 6
+probe z
+wait 10
+shot vh_memory
+wait 3
+quit

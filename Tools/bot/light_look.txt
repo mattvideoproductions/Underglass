@@ -1,0 +1,38 @@
+exec r.ScreenPercentage 70
+wait 4
+tele 5520 4700 -2740
+view -38 -14 620
+wait 3
+ltlog
+shot f_r1_play
+cam 49 53 -22 -42 -20 80 12
+wait 1.5
+shot b_r1
+tele 6900 4750 -2740
+wait 1
+cam 81 53 -20 -142 -24 85 14
+wait 2
+shot c_r2
+tele 7783 3010 -2750
+wait 1
+cam 66 39 -20 -42 -24 85 14
+wait 2
+shot d_r3
+tele 5700 3100 -2750
+wait 1
+cam 64 27.5 -21 145 -16 85 12
+wait 2
+shot e_r4
+nocam
+tele 5000 4600 -2720
+view -20 -16 620
+wait 2
+shot g_entry
+tele 7600 4500 -2740
+view -125 -18 650
+wait 2
+shot h_r2_play
+cam 46 22 -4 40 -28 62 25
+wait 2
+shot a_outside
+quit

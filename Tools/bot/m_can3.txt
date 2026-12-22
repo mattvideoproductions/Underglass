@@ -1,0 +1,16 @@
+# the shot at the watering can from the crate top, where the full run takes it
+wait 2
+size 1.26
+tele 2894 535 690
+view 180 6 620
+wait 2
+probe z
+down RightMouseButton
+wait .3
+aim 1
+wait .4
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+expect done0 1 14
+quit

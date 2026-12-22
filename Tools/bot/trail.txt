@@ -1,0 +1,52 @@
+# the new-look reel: one minute of the world as a player sees it
+ui 1
+wait 27
+rec trail
+wait 4
+tap LeftMouseButton .05
+wait .5
+tap LeftMouseButton .05
+wait .4
+tap LeftMouseButton .05
+wait 2.6
+down W
+wait 3
+tap SpaceBar .25
+wait 1.6
+up W
+wait .6
+stoprec
+complete 0
+wait 16
+tele 1800 -1750 -2650
+view -90 -10 620
+wait 3
+rec trail2
+wait 1
+down W
+wait 3
+up W
+wait 4
+shot v1
+cam 22.4 -29.6 -25.1 -92 -16 48 5
+wait 3.5
+cam 9.5 -30.6 -24.8 -84 -12 55 5
+wait 3.5
+cam 30.5 -29.8 -24.5 -103 -14 55 6
+wait 3.5
+nocam
+stoprec
+tele -1700 -300 120
+view 170 -14 620
+wait 2.5
+rec trail3
+down W
+wait 3
+up W
+wait 3
+shot v2
+tele 900 -200 120
+view 20 -14 620
+wait 5
+stoprec
+quit

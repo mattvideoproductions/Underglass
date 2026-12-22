@@ -1,0 +1,31 @@
+ui 0
+wait 2
+mark small
+tele -900 -950 80
+size 0.6
+wait 3
+shot a_060
+size 1
+wait 2.5
+shot b_100
+size 2
+wait 3
+shot c_200
+down W
+wait 1.2
+up W
+wait 1
+size 3.4
+wait 4
+shot d_340
+touching
+mark wring
+down R
+wait 9
+probe size
+shot e_wring
+up R
+expect small .8
+wait 2
+shot f_after
+quit

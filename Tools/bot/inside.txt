@@ -1,0 +1,28 @@
+ui 0
+wait 2
+tele -900 -150 70
+view 90 -14 420
+wait 1
+swallow Pebble_C
+wait 1.5
+cam -9 -3.9 1.2 90 -14 34 2.4
+wait .4
+shot a_pebble
+swallow SeedBean
+wait 1.2
+shot b_bean
+swallow Marble
+wait 1.2
+shot c_marble
+cam -7 -2.9 1.4 148 -16 34 2.4
+wait .3
+shot d_side
+nocam
+down R
+wait 2
+up R
+wait 1.2
+cam -9 -4.6 2.4 90 -30 46 3.2
+wait .3
+shot e_spill
+quit

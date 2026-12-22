@@ -1,0 +1,70 @@
+wait 4
+view 10 -12 480
+rec a_roll
+down W
+wait 1.2
+look 25 0 1.2
+wait .6
+tap SpaceBar .12
+look -35 0 1.2
+wait 1.4
+tap SpaceBar .3
+wait 1.6
+up W
+wait 1
+stoprec
+tele -1500 -1240 60
+view 180 -4 560
+wait 1.5
+rec b_dandelion
+down W
+wait 2.2
+up W
+wait 2.5
+stoprec
+tele -1700 -300 -1700
+view 180 6 560
+wait 1.5
+rec c_web
+aim .55
+down RightMouseButton
+wait .7
+tap SpaceBar .12
+wait .3
+up RightMouseButton
+wait 3
+stoprec
+tele -1900 -500 -1700
+view 30 -8 480
+wait 1
+rec d_shelf
+down W
+wait 1.5
+look 20 0 1
+tap SpaceBar .2
+wait 2
+up W
+down Q
+wait 1.6
+up Q
+wait 1.6
+stoprec
+tele 2600 -1370 60
+view 0 -6 520
+wait 1
+rec e_pod
+down W
+wait 1.6
+up W
+wait 2
+stoprec
+tele -900 1230 60
+view 180 -14 520
+wait 1
+rec f_sundew
+down W
+wait 1.8
+up W
+wait 1.5
+stoprec
+quit

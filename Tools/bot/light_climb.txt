@@ -1,0 +1,254 @@
+exec r.ScreenPercentage 50
+wait 4
+mark leaves
+ltreset
+size 1
+tele 7360 4480 -2740
+view 120 -20 640
+wait 1.5
+ltwalk 2310 2075 5
+expect ltthere 0 6
+ltwalk 2238 2093 5
+expect ltthere 0 6
+ltwalk 2163 2136 5
+expect ltthere 0 6
+ltwalk 2118 2190 5
+expect ltthere 0 6
+ltwalk 1900 2150 5
+expect ltthere 0 6
+ltwalk 2830 1930 5
+expect ltthere 0 6
+expect steps .9 3
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 2600 1740 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 2330 1570 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 2050 1545 1.6
+wait 2.2
+probe ltz
+ltlog
+cam 72 44 -22 40 -8 80 9
+wait .5
+shot leaves
+nocam
+wait 1
+mark vine
+ltreset
+size 1
+tele 5800 3400 -2740
+view 180 -20 640
+wait 1.5
+down R
+wait 5.5
+up R
+wait .5
+ltwalk 700 840 8
+expect ltthere 0 9
+ltwalk 330 860 8
+expect ltthere 0 9
+ltwalk 230 1080 8
+expect ltthere 0 9
+ltwalk 90 1110 8
+expect ltthere 0 9
+wait .6
+ltwalk 250 1150 5
+expect ltthere 0 6
+ltwalk 480 1240 5
+expect ltthere 0 6
+wait 9
+ltwalk 1000 1300 8
+expect ltthere 0 9
+ltwalk 1080 800 8
+expect ltthere 0 9
+ltwalk 900 500 6
+expect ltthere 0 7
+wait 4
+expect sunin 1 2
+wait 4
+cam 53 16 -16 90 8 70 9
+wait 1
+shot vine_wall
+nocam
+down R
+wait 9
+up R
+wait .5
+view -90 -20 640
+ltwalk 620 500 8
+expect ltthere 0 9
+ltwalk 525 150 8
+expect ltthere 0 9
+ltwalk 550 20 8
+expect ltthere 0 9
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 550 -200 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 376 -500 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 723 -500 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 550 -200 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 376 -499 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 723 -500 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 550 -200 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 376 -499 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 723 -500 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 549 -200 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 376 -499 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 723 -500 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 549 -200 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 376 -499 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 723 -500 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 549 -200 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 376 -499 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 723 -499 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 550 -200 1.6
+wait 2.2
+probe ltz
+ltlog
+cam 62 14 -5 135 10 70 16
+wait .5
+shot vine_top
+quit

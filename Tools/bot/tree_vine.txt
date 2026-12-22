@@ -1,0 +1,219 @@
+# five swings: from the bench edge jump at the ivy holding E, pump with W/S, let go of E on the forward rise
+exec r.ScreenPercentage 50
+wait 3
+mark try0
+up E W S
+tele 3050 1450 60
+view 0 -12 900
+wait 2.5
+down E W
+wait .28
+tap SpaceBar .12
+expect tree_vine 1 2.5
+up W
+wait .1
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_rel 1 8
+shot swing0
+up E
+wait 1.2
+up W
+wait 1.6
+probe x
+probe z
+probe tree_terrace
+shot landed0
+mark try1
+up E W S
+tele 3050 1475 60
+view 0 -12 900
+wait 2.5
+down E W
+wait .28
+tap SpaceBar .12
+expect tree_vine 1 2.5
+up W
+wait .1
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_rel 1 8
+shot swing1
+up E
+wait 1.2
+up W
+wait 1.6
+probe x
+probe z
+probe tree_terrace
+shot landed1
+mark try2
+up E W S
+tele 3050 1425 60
+view 0 -12 900
+wait 2.5
+down E W
+wait .28
+tap SpaceBar .12
+expect tree_vine 1 2.5
+up W
+wait .1
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_rel 1 8
+shot swing2
+up E
+wait 1.2
+up W
+wait 1.6
+probe x
+probe z
+probe tree_terrace
+shot landed2
+mark try3
+up E W S
+tele 3050 1462 60
+view 0 -12 900
+wait 2.5
+down E W
+wait .28
+tap SpaceBar .12
+expect tree_vine 1 2.5
+up W
+wait .1
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_rel 1 8
+shot swing3
+up E
+wait 1.2
+up W
+wait 1.6
+probe x
+probe z
+probe tree_terrace
+shot landed3
+mark try4
+up E W S
+tele 3050 1438 60
+view 0 -12 900
+wait 2.5
+down E W
+wait .28
+tap SpaceBar .12
+expect tree_vine 1 2.5
+up W
+wait .1
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_back 1 9
+up W
+down S
+expect tree_fwd 1 9
+up S
+down W
+expect tree_rel 1 8
+shot swing4
+up E
+wait 1.2
+up W
+wait 1.6
+probe x
+probe z
+probe tree_terrace
+shot landed4
+quit

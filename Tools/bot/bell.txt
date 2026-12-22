@@ -1,0 +1,46 @@
+exec r.ScreenPercentage 50
+wait 3
+mark d0
+essence 2
+tele 6250 0 2700
+view 0 -20 700
+wait .5
+probe z
+wait .4
+probe z
+probe x
+probe y
+wait .5
+probe z
+probe done1
+wait 2
+mark d1
+essence 2
+tele 6180 60 2700
+view 0 -20 700
+wait .5
+probe z
+wait .4
+probe z
+probe x
+probe y
+wait .5
+probe z
+probe done1
+wait 2
+mark d2
+essence 2
+tele 6330 -70 2700
+view 0 -20 700
+wait .5
+probe z
+wait .4
+probe z
+probe x
+probe y
+wait .5
+probe z
+probe done1
+wait 2
+expect done1 1 1
+quit

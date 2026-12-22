@@ -1,0 +1,223 @@
+# Gate: every claimed act is caused by keys. tele / beespent / beeready / antsreset / size only set the scene.
+exec r.ScreenPercentage 50
+wait 3
+# ---- bee revived by giving up dew (clench beside her)
+mark dew
+beespent -2000 -260 30
+tele -2150 -260 55
+view 0 -14 520
+wait 1.5
+probe friend
+wait .5
+down R
+wait 1.2
+up R
+expect friend 1 12
+probe size
+wait 2
+# ---- bee revived with honey picked up off the bench
+mark honey
+tele -980 -1240 60
+view 180 -14 520
+wait .5
+down W
+wait .5
+up W
+wait .5
+probe essence
+beespent -2000 -260 30
+tele -2145 -260 55
+view 0 -14 520
+wait 1
+expect friend 1 14
+essence 0 0
+wait 2
+# ---- five flights. catch her legs with E, steer with W, try 3 by jumping up into her
+mark carry1
+beeready -2200 -700 160
+tele -2200 -700 60
+view 4 -12 620
+wait .8
+down E
+expect carry 1 3
+up E
+down W
+wait 12.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+mark carry2
+beeready -2500 100 160
+tele -2500 100 60
+view -8 -12 620
+wait .8
+down E
+expect carry 1 3
+up E
+down W
+wait 12.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+mark carry3
+tele -1500 -800 60
+view 10 -12 620
+wait .6
+beeready -1500 -800 190
+wait .05
+tap SpaceBar .25
+expect carry 1 3
+down W
+wait 12.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+mark carry4
+beeready 1800 -300 160
+tele 1800 -300 60
+view 178 -12 620
+wait .8
+down E
+expect carry 1 3
+up E
+down W
+wait 12.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+mark carry5
+beeready -600 -900 160
+tele -600 -900 60
+view 70 -12 620
+wait .8
+down E
+expect carry 1 3
+up E
+down W
+wait 4
+look 60 0 1
+wait 8.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+probe carrygood
+expect carrygood 4 1
+probe beeclip
+# ---- too big: she refuses the lift and rides on top
+mark big
+size 1.6
+beeready -2000 -500 170
+tele -2200 -500 90
+view 0 -14 620
+wait 1
+down E
+expect ontop 1 8
+up E
+probe carry
+down W
+wait 1.5
+up W
+wait 1
+probe ontop
+size 1
+wait 3
+probe ontop
+# ---- ants: shove the twig off their path (trust up), then charge them (trust down)
+mark twig
+beeready -2600 900 200
+antsreset 0
+tele -420 -730 60
+view 0 -18 560
+wait 2
+probe antblocked
+probe anttrust
+probe twigmoved
+down W
+wait 1.0
+up W
+wait 1
+probe twigmoved
+expect anttrust 1 4
+wait 7
+mark kick
+probe anttrust
+tele -1180 -740 55
+view 0 -18 560
+wait 1
+antsreset 1
+wait .5
+down W
+wait 1.3
+up W
+wait 1
+probe antbowled
+probe anttrust
+# ---- crumb earns trust
+mark crumb
+antsreset 1
+tele -380 -540 55
+view 180 -18 560
+wait 2
+down W
+wait 1.0
+up W
+wait 1.5
+probe crumbnear
+expect anthauls 1 30
+probe anttrust
+# ---- the living bridge: holds size 1
+mark bridge
+size 1
+antsreset 1
+tele -520 -1120 60
+view -90 -20 620
+expect antbridge 2 12
+wait 1
+down W
+expect antsag 25 3
+up W
+wait 1
+probe y
+probe z
+probe antsag
+probe antbridge
+down W
+wait .9
+up W
+wait 1
+probe y
+probe z
+# ---- and lets go at 1.5
+mark collapse
+size 1.5
+antsreset 1
+tele -520 -1180 90
+view -90 -20 620
+wait 2.5
+expect antbridge 1 4
+wait 5
+down W
+expect antbridge 3 4
+up W
+probe y
+probe z
+wait 3
+probe y
+probe z
+# ---- cost
+mark cost
+size 1
+beeready -500 -500 170
+tele -520 -900 60
+wait 3
+perf
+wait 8
+perfend
+probe beems
+probe antms
+quit

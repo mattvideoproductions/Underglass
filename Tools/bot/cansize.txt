@@ -1,0 +1,63 @@
+exec r.ScreenPercentage 40
+wait 3
+mark s1.0
+size 1.0
+tele 2900 550 740
+view 180 6 620
+wait 1.8
+down RightMouseButton
+wait .2
+aim 1
+wait .3
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 7
+probe canup
+probe done0
+mark s1.1
+size 1.1
+tele 2900 550 740
+view 180 6 620
+wait 1.8
+down RightMouseButton
+wait .2
+aim 1
+wait .3
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 7
+probe canup
+probe done0
+mark s1.22
+size 1.22
+tele 2900 550 740
+view 180 6 620
+wait 1.8
+down RightMouseButton
+wait .2
+aim 1
+wait .3
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 7
+probe canup
+probe done0
+mark s1.5
+size 1.5
+tele 2900 550 740
+view 180 6 620
+wait 1.8
+down RightMouseButton
+wait .2
+aim 1
+wait .3
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 7
+probe canup
+probe done0
+quit

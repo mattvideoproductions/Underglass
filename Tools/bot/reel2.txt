@@ -1,0 +1,37 @@
+wait 4
+size 1.65
+tele 2900 550 720
+view 180 6 620
+wait 1
+down RightMouseButton
+wait .2
+aim 1
+wait .4
+rec g_can
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 17
+stoprec
+size 1
+wait 1
+essence 2
+rec h_bell
+tele 6250 40 2900
+view 0 -25 700
+wait 10
+stoprec
+expect done1 1 2
+essence 0
+tele -4100 -350 -2720
+cam -36.5 -13 -23.5 118 -8 62 12
+wait 1
+rec i_beetle
+wait 4
+nocam
+bait
+wait .5
+cam -51 4 -23.5 20 -10 66 12
+wait 13
+stoprec
+quit

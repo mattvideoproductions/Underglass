@@ -1,0 +1,40 @@
+exec r.ScreenPercentage 75
+wait 4
+tele 2000 -1200 80
+cam 24 3 16 65.4 -16.9 60 30
+wait .7
+shot s_bench
+cam 6 30 8 -5.7 0.0 60 30
+wait .7
+shot s_desk
+cam 60 6 16 137.6 -9.1 60 30
+wait .7
+shot s_terrace
+cam 36 56 18 -90.0 -19.7 60 28
+wait .7
+shot s_back
+cam 33.2 27 -3.5 42.3 -18.6 45 4
+wait .7
+shot c_bark
+cam 27.8 11.6 5.6 54.0 -36.3 40 6
+wait .7
+shot c_leaf
+cam 27.6 16.4 1.2 23.4 -8.5 45 4
+wait .7
+shot c_lemon
+cam 33 25.6 7 49.4 -23.5 50 5.4
+wait .7
+shot c_joint
+cam 31 17 -13 67.8 -30.5 50 12
+wait .7
+shot c_tub
+cam 32.6 21.5 -16.5 69.0 -18.7 45 5
+wait .7
+shot c_label
+cam 33.5 29.5 32 46.5 -54.0 55 6
+wait .7
+shot c_nest
+cam 2 -14 22 51.0 -14.5 62 52
+wait .7
+shot s_wide
+quit

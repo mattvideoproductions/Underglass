@@ -1,0 +1,51 @@
+wait 3
+mc_cam 0
+mc_reset
+tele 900 2500 -300
+size 0.6
+wait 3
+tele 520 3300 -20
+view 180 -22 620
+wait 1.5
+mc_log
+goto 220 3300 -80 3
+tele 900 2500 -250
+wait 7
+mc_log
+probe mc_stage
+shot size6
+size 1
+wait 2
+mc_reset
+tele 900 2500 -300
+size 2
+wait 3
+tele 520 3300 -20
+view 180 -22 620
+wait 1.5
+mc_log
+goto 220 3300 -80 3
+tele 900 2500 -250
+wait 7
+mc_log
+probe mc_stage
+shot size20
+size 1
+wait 2
+mc_reset
+tele 900 2500 -300
+size 4
+wait 3
+tele 520 3300 -20
+view 180 -22 620
+wait 1.5
+mc_log
+goto 220 3300 -80 3
+tele 900 2500 -250
+wait 7
+mc_log
+probe mc_stage
+shot size40
+size 1
+wait 2
+quit

@@ -1,0 +1,50 @@
+ui 0
+wait 2
+tele -900 -150 70
+view 90 -14 420
+wait 1
+down E
+wait .5
+goto -900 0 30 3
+wait 1
+up E
+expect held 1
+cam -9 -2.4 1.1 90 -14 34 1.9
+wait .5
+shot a_one
+nocam
+down E
+goto -957 -240 12 4
+wait .8
+goto -635 40 13 5
+wait 1
+up E
+probe held
+expect held 2
+view 60 -12 300
+wait 1
+shot b_more
+look 120 0 1
+wait 1.2
+shot c_side
+rec hold
+goto -300 -100 30 3
+tap SpaceBar
+wait 1.5
+view 0 -12 420
+down RightMouseButton
+aim .7
+wait 1
+shot d_aim
+tap LeftMouseButton
+wait .12
+shot e_fire
+wait 1.2
+tap LeftMouseButton
+wait 1
+tap LeftMouseButton
+wait 1
+up RightMouseButton
+stoprec
+expect fired 2
+quit

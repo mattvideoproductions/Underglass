@@ -1,0 +1,49 @@
+# the fixes, filmed: water in the can, over the lip, frozen, the contest
+exec r.ScreenPercentage 100
+exec r.MotionBlur.Amount .2
+wait 3
+size .8
+tele 2110 550 1150
+view 0 -45 700
+wait .6
+rec can
+wait 6.5
+stoprec
+size 1.15
+tele -2450 2290 -1500
+view 90 -8 560
+down W
+wait .8
+rec lip
+wait 6
+stoprec
+up W
+tele -3300 -100 -2740
+size 1.2
+view 180 -12 460
+wait 1.5
+rec ice
+essence 2
+wait 1.4
+down W
+wait 1.8
+up W
+wait .6
+down R
+wait 2.2
+up R
+wait .8
+stoprec
+complete 0
+complete 1
+complete 2
+complete 3
+wait 34
+size 2.2
+tele -5250 100 700
+view 200 -24 820
+rec dive
+wait 6.5
+stoprec
+probe lastdive
+quit

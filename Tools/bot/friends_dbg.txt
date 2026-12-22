@@ -1,0 +1,66 @@
+exec r.ScreenPercentage 50
+wait 3
+mark crumb
+antsreset 1
+tele -380 -540 55
+view 180 -18 560
+wait 2
+down W
+wait .55
+up W
+wait 1.5
+probe crumbnear
+expect anthauls 1 30
+probe anttrust
+# ---- the living bridge: holds size 1
+mark bridge
+size 1
+antsreset 1
+tele -520 -1120 60
+view -90 -20 620
+expect antbridge 2 12
+wait 1
+down W
+expect antsag 25 3
+up W
+wait 1
+probe y
+probe z
+probe antsag
+probe antbridge
+down W
+wait .9
+up W
+wait 1
+probe y
+probe z
+# ---- and lets go at 1.5
+mark collapse
+size 1.5
+antsreset 1
+tele -520 -1100 80
+view -90 -20 620
+wait 2
+expect antbridge 1 4
+wait 5
+down W
+wait 1.0
+up W
+expect antbridge 3 5
+probe y
+probe z
+wait 3
+probe y
+probe z
+# ---- cost
+mark cost
+size 1
+beeready -500 -500 170
+tele -520 -900 60
+wait 3
+perf
+wait 8
+perfend
+probe beems
+probe antms
+quit

@@ -1,0 +1,47 @@
+exec r.ScreenPercentage 100
+wait 3
+view 5 -12 480
+rec play1
+wait 1.2
+mark roll
+goto -1500 260 60 6
+wait 2.6
+mark shroom
+tele -1360 160 420
+wait 1.8
+mark pot
+tele -1750 -320 80
+view 0 -10 470
+down W
+wait 1.6
+up W
+wait .8
+mark stack
+tele -420 60 60
+view 60 -12 470
+down W
+wait 1.8
+up W
+mark flower
+tele 60 200 120
+view 60 -8 480
+wait .5
+down W
+wait .5
+tap SpaceBar .2
+wait 1.4
+up W
+wait .6
+mark can
+size 1.6
+tele 1450 540 760
+view 0 -10 620
+wait .4
+down W RightMouseButton
+wait .3
+tap SpaceBar .05
+wait .5
+up W RightMouseButton
+wait 4
+stoprec
+quit

@@ -1,0 +1,393 @@
+exec r.ScreenPercentage 67
+wait 4
+probe chime_maxang
+tele 5180 -1180 575
+view 0 -12 620
+wait 2
+shot g_chimes_start
+mark wrong_order
+tele 5270 -1520 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+tele 5270 -1350 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+tele 5270 -1180 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+tele 5270 -1010 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+tele 5270 -840 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+probe chime1
+probe chime2
+probe chime3
+probe chime4
+probe chime5
+expect chime1 1 .1
+expect chime2 1 .1
+expect chime3 1 .1
+expect chime4 1 .1
+expect chime5 1 .1
+probe chimes_solved
+shot g_after_wrong
+wait 21
+mark tune
+tele 5270 -1010 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+tele 5270 -1350 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+tele 5270 -840 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+tele 5270 -1520 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+tele 5270 -1180 575
+view 0 -12 560
+wait .9
+down W
+wait .6
+up W
+wait .15
+down S
+wait .25
+up S
+wait .7
+expect chimes_solved 1 2
+wait 1.2
+cam 50.6 -11.8 9.0 0 -12 60 4.6
+wait .3
+shot g_solved
+wait 2
+shot g_bloom
+wait 3
+nocam
+probe dew
+mark roll
+tele 5330 -1180 575
+view 0 -14 700
+wait 1
+size 0.6
+wait 1
+tele 5300 -1500 578
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+tele 5300 -1180 578
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+tap SpaceBar .2
+down W
+wait .5
+up W
+wait .3
+tele 5300 -860 578
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+shot g_size6
+probe chime_maxang
+probe chime_nan
+size 1
+wait 1
+tele 5300 -1500 600
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+tele 5300 -1180 600
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+tap SpaceBar .2
+down W
+wait .5
+up W
+wait .3
+tele 5300 -860 600
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+shot g_size10
+probe chime_maxang
+probe chime_nan
+size 2
+wait 1
+tele 5300 -1500 655
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+tele 5300 -1180 655
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+tap SpaceBar .2
+down W
+wait .5
+up W
+wait .3
+tele 5300 -860 655
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+shot g_size20
+probe chime_maxang
+probe chime_nan
+size 4
+wait 1
+tele 5300 -1500 765
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+tele 5300 -1180 765
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+tap SpaceBar .2
+down W
+wait .5
+up W
+wait .3
+tele 5300 -860 765
+wait .4
+down W
+wait .8
+up W
+down D
+wait .35
+up D
+down S
+wait .3
+up S
+down A
+wait .7
+up A
+shot g_size40
+probe chime_maxang
+probe chime_nan
+size 1
+mark jar
+tele -1640 300 -1745
+view 0 -18 520
+wait 3
+shot g_jar_closed
+down RightMouseButton
+wait .25
+aim .3
+wait .3
+shot g_jar_aim
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+expect jar_open 1 3
+probe cork_hit
+wait .5
+shot g_jar_open
+wait 2
+shot g_pour
+wait 8
+probe ff_out
+probe ff_dist
+expect ff_near 1 1
+shot g_follow
+down W
+wait .6
+up W
+tap SpaceBar .2
+wait .25
+shot g_swirl
+wait 2
+probe chime_ms
+probe chime_ms_worst
+probe ff_ms
+probe ff_ms_worst
+probe chime_maxang
+probe chime_nan
+quit

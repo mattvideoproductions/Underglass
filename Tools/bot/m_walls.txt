@@ -1,0 +1,50 @@
+exec r.ScreenPercentage 60
+wait 2
+size 1.9
+tele 9500 5500 -2600
+view 45 -5 900
+wait 2
+shot corner1
+down W
+wait 5
+up W
+expect inhouse 1 .1
+tele 9000 5500 3900
+view 90 10 700
+wait .5
+shot eave
+down W SpaceBar
+wait 6
+up W SpaceBar
+expect inhouse 1 .1
+tele -9500 -5500 -2600
+view 225 -5 900
+wait 1
+shot corner2
+down W
+wait 5
+up W
+expect inhouse 1 .1
+size .7
+tele 9500 -5500 -2600
+view -45 -5 700
+wait 2
+down W
+wait 5
+shot corner3
+up W
+expect inhouse 1 .1
+tele 3000 5600 4100
+view 90 20 700
+down W
+wait 4
+up W
+expect inhouse 1 .1
+tele -4200 200 -2700
+view 90 -4 1000
+wait 1.5
+shot pipe
+view 200 0 1100
+wait 1
+shot pipe2
+quit

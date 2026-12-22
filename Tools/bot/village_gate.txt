@@ -1,0 +1,160 @@
+# The village gate. tele only sets a scene up; every thing claimed is then done by keys.
+wait 2
+size 1
+tele 2900 -3080 -2690
+view -90 -18 620
+wait 3
+expect village_folk 14 2
+# 1. bounce court: from the lane, a charged jump onto the drum and through a ring
+mark ring
+tele 2900 -3195 -2700
+view -90 -18 620
+wait 2
+down SpaceBar
+wait .34
+up SpaceBar
+down W
+wait .55
+up W
+expect village_rings 1 9
+shot gate_ring
+wait 2
+# 2. the well: shove the thimble bucket to it, then take the rope end and back away
+mark well
+tele 1385 -3215 -2710
+view -52 -18 620
+wait 1
+village_face 1600 -3495 40
+down W
+expect village_well 1 4
+up W
+wait 1.6
+village_face 1795 -3300 70
+down W
+expect village_arrived 1 5
+up W
+down E
+wait .6
+village_face 1885 -2860 110
+down W
+expect village_well 3 6
+up W
+up E
+village_face
+shot gate_well
+expect village_greets 1 2
+wait 4
+shot gate_greeting
+# 3. the lamps: borrow the fireflies' light and carry it down the row
+mark lamps
+tele 760 -3170 -2710
+view -160 -18 620
+wait 1
+village_face 530 -3270 60
+down W
+expect village_glow 1 5
+up W
+wait .3
+village_face 840 -3190 110
+down W
+expect village_arrived 1 5
+up W
+village_face 1280 -3090 110
+down W
+expect village_arrived 1 5
+up W
+village_face 1700 -3090 110
+down W
+expect village_arrived 1 5
+up W
+village_face 2125 -3200 110
+down W
+expect village_arrived 1 5
+up W
+village_face 2720 -3215 110
+down W
+expect village_arrived 1 5
+up W
+village_face 3100 -3090 110
+down W
+expect village_arrived 1 5
+up W
+village_face
+expect village_lamps 6 2
+expect village_evening 1 1
+wait 3
+shot gate_evening
+# 4. down the lane at three sizes without sticking
+mark roll06
+size 0.6
+tele 700 -3150 -2720
+wait 1.5
+village_face 1900 -3150 150
+down W
+expect village_arrived 1 7
+up W
+village_face 3150 -3150 150
+down W
+expect village_arrived 1 7
+up W
+mark roll10
+size 1.0
+tele 700 -3150 -2700
+wait 1.5
+village_face 1900 -3150 150
+down W
+expect village_arrived 1 7
+up W
+village_face 3150 -3150 150
+down W
+expect village_arrived 1 7
+up W
+mark roll15
+size 1.5
+tele 700 -3150 -2680
+wait 1.5
+village_face 1900 -3150 150
+down W
+expect village_arrived 1 7
+up W
+village_face 3150 -3150 150
+down W
+expect village_arrived 1 7
+up W
+village_face
+size 1.0
+# 5. fright: a ram, a fall, and the neighbours putting them right
+wait 3
+village_aim 260
+wait .1
+down W
+wait .7
+up W
+expect village_knocks 1 6
+shot gate_knocked
+expect village_rescues 1 14
+expect village_frights 1 1
+# 6. the numbers
+wait 5
+expect village_floatok 1 1
+expect village_stillok 1 1
+expect village_msok 1 1
+probe village_float
+probe village_still
+probe village_ms
+probe village_msworst
+probe village_nudges
+probe village_greets
+tele 2000 -3000 -2690
+view -90 -20 700
+wait 3
+perf on
+wait 6
+perfend shown
+village_hide
+wait 3
+perf on
+wait 6
+perfend hidden
+village_hide 1
+quit

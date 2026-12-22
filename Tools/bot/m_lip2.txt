@@ -1,0 +1,18 @@
+# the lip again, after coming onto the leg from somewhere higher
+exec r.ScreenPercentage 100
+wait 2
+size 1.15
+tele 2110 550 1150
+wait 1
+tele -2450 2290 -1500
+view 90 -8 560
+down W
+wait .5
+rec lip
+expect vaults 1 9
+expect z -420 4
+wait 1
+up W
+wait 1
+stoprec
+quit

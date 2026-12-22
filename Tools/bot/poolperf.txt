@@ -1,0 +1,25 @@
+exec r.VSync 0
+exec t.MaxFPS 0
+wait 5
+complete 0
+complete 1
+wait 2
+complete 2
+wait 16
+perf
+wait 4
+perfend bench
+tele -5400 300 -1500
+wait 4
+view 180 -14 620
+wait 1
+perf
+wait 5
+perfend pool
+probe waves
+probe splashes
+down W
+wait 1.2
+up W
+probe waves
+quit

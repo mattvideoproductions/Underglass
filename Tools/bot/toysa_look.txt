@@ -1,0 +1,52 @@
+exec r.ScreenPercentage 67
+wait 4
+cam 50.5 -11.8 8.2 0 -8 55 4.5
+wait 1.5
+shot a_front
+cam 52.6 -11.8 7.4 0 -6 55 2.4
+wait .5
+shot a_close
+cam 55.2 -5.0 8.0 -92 -8 55 6.5
+wait .5
+shot a_side
+cam 58.6 -11.8 9.0 180 -16 60 3.6
+wait .5
+shot a_back
+cam 53.6 -13.0 6.4 25 6 55 2.0
+wait .5
+shot a_under
+cam 45 -12 11 0 -14 55 10
+wait .5
+shot a_far
+nocam
+tele 5270 -1010 575
+view 0 -12 560
+wait 2
+shot a_player
+touching
+tele 5270 -840 575
+wait 2
+shot a_player5
+touching
+cam -14.6 3.0 -16.3 0 -10 55 3.4
+wait 1.5
+shot j_front
+cam -12.9 2.0 -16.6 35 -14 50 1.5
+wait .5
+shot j_mouth
+cam -10.6 -0.5 -16.0 90 -18 55 3.8
+wait .5
+shot j_side
+cam -10.5 4.6 -15.6 -62 -34 55 2.4
+wait .5
+shot j_top
+nocam
+tele -2400 300 -1745
+view 0 -12 620
+wait 3
+shot j_approach
+tele -1600 300 -1745
+view 0 -16 480
+wait 2
+shot j_near
+quit

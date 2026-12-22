@@ -1,0 +1,27 @@
+exec r.ScreenPercentage 100
+wait 4
+view 10 -9 460
+wait 1.5
+shot 01_wake
+cam -14 -9 4.5 25 -14 55 16
+wait 1.5
+shot 02_bench
+cam -31 -13 9 24 -12 60 30
+wait 1.5
+shot 03_benchwide
+cam 44 -24 16 18 -10 60 28
+wait 1.5
+shot 04_terrace
+cam -20 -40 -20 40 8 70 60
+wait 1.5
+shot 05_floor
+cam -24 9 -15.5 -28 -9 62 14
+wait 1.5
+shot 06_under
+cam -30 -34 -6 145 -10 55 48
+wait 1.5
+shot 07_fountain
+cam 2 -5 3.2 95 -14 45 8
+wait 1.5
+shot 08_soil
+quit

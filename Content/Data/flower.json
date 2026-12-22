@@ -1,0 +1,310 @@
+[
+ {
+  "mesh": "SM_FlowerPetal_A",
+  "pos_m": [
+   1.1814,
+   -0.3056,
+   3.7942
+  ],
+  "rot_euler_deg_xyz": [
+   14.982,
+   6.682,
+   8.822
+  ],
+  "scale": 0.9633
+ },
+ {
+  "mesh": "SM_FlowerPetal_A",
+  "pos_m": [
+   1.1388,
+   -0.1964,
+   3.8392
+  ],
+  "rot_euler_deg_xyz": [
+   37.027,
+   -5.781,
+   39.882
+  ],
+  "scale": 1.0025
+ },
+ {
+  "mesh": "SM_FlowerPetal_A",
+  "pos_m": [
+   1.0461,
+   -0.159,
+   3.9168
+  ],
+  "rot_euler_deg_xyz": [
+   49.059,
+   -25.557,
+   66.357
+  ],
+  "scale": 1.014
+ },
+ {
+  "mesh": "SM_FlowerPetal_A",
+  "pos_m": [
+   0.9549,
+   -0.2148,
+   3.9835
+  ],
+  "rot_euler_deg_xyz": [
+   29.956,
+   -59.514,
+   117.231
+  ],
+  "scale": 0.9528
+ },
+ {
+  "mesh": "SM_FlowerPetal_A",
+  "pos_m": [
+   0.9151,
+   -0.3461,
+   4.0017
+  ],
+  "rot_euler_deg_xyz": [
+   -22.174,
+   -67.362,
+   -162.718
+  ],
+  "scale": 0.9717
+ },
+ {
+  "mesh": "SM_FlowerPetal_A",
+  "pos_m": [
+   0.9524,
+   -0.4531,
+   3.961
+  ],
+  "rot_euler_deg_xyz": [
+   -49.33,
+   -40.586,
+   -98.549
+  ],
+  "scale": 0.9757
+ },
+ {
+  "mesh": "SM_FlowerPetal_A",
+  "pos_m": [
+   1.0542,
+   -0.4964,
+   3.8757
+  ],
+  "rot_euler_deg_xyz": [
+   -46.887,
+   -14.707,
+   -67.842
+  ],
+  "scale": 1.0366
+ },
+ {
+  "mesh": "SM_FlowerPetal_A",
+  "pos_m": [
+   1.148,
+   -0.4323,
+   3.8078
+  ],
+  "rot_euler_deg_xyz": [
+   -30.785,
+   2.573,
+   -37.176
+  ],
+  "scale": 0.9546
+ },
+ {
+  "mesh": "SM_FlowerPetal_B",
+  "pos_m": [
+   1.1792,
+   -0.2659,
+   3.8641
+  ],
+  "rot_euler_deg_xyz": [
+   17.213,
+   -11.739,
+   16.455
+  ],
+  "scale": 0.9937
+ },
+ {
+  "mesh": "SM_FlowerPetal_B",
+  "pos_m": [
+   1.1174,
+   -0.1982,
+   3.9201
+  ],
+  "rot_euler_deg_xyz": [
+   47.22,
+   -27.382,
+   42.325
+  ],
+  "scale": 0.9967
+ },
+ {
+  "mesh": "SM_FlowerPetal_B",
+  "pos_m": [
+   1.0331,
+   -0.2093,
+   3.986
+  ],
+  "rot_euler_deg_xyz": [
+   69.492,
+   -50.104,
+   66.226
+  ],
+  "scale": 0.9763
+ },
+ {
+  "mesh": "SM_FlowerPetal_B",
+  "pos_m": [
+   0.9804,
+   -0.2793,
+   4.0207
+  ],
+  "rot_euler_deg_xyz": [
+   58.262,
+   -77.629,
+   101.279
+  ],
+  "scale": 0.9423
+ },
+ {
+  "mesh": "SM_FlowerPetal_B",
+  "pos_m": [
+   0.9798,
+   -0.3988,
+   4.0089
+  ],
+  "rot_euler_deg_xyz": [
+   -63.13,
+   -66.842,
+   -96.905
+  ],
+  "scale": 0.931
+ },
+ {
+  "mesh": "SM_FlowerPetal_B",
+  "pos_m": [
+   1.0347,
+   -0.4628,
+   3.9587
+  ],
+  "rot_euler_deg_xyz": [
+   -55.363,
+   -39.252,
+   -69.66
+  ],
+  "scale": 1.0184
+ },
+ {
+  "mesh": "SM_FlowerPetal_B",
+  "pos_m": [
+   1.1272,
+   -0.4534,
+   3.8862
+  ],
+  "rot_euler_deg_xyz": [
+   -30.641,
+   -19.217,
+   -45.968
+  ],
+  "scale": 1.0082
+ },
+ {
+  "mesh": "SM_FlowerPetal_B",
+  "pos_m": [
+   1.1845,
+   -0.3635,
+   3.8498
+  ],
+  "rot_euler_deg_xyz": [
+   -18.445,
+   -7.499,
+   -12.495
+  ],
+  "scale": 1.001
+ },
+ {
+  "mesh": "SM_FlowerPetal_C",
+  "pos_m": [
+   1.1928,
+   -0.2969,
+   3.9142
+  ],
+  "rot_euler_deg_xyz": [
+   6.422,
+   -31.122,
+   5.779
+  ],
+  "scale": 0.9007
+ },
+ {
+  "mesh": "SM_FlowerPetal_C",
+  "pos_m": [
+   1.1295,
+   -0.2277,
+   3.9716
+  ],
+  "rot_euler_deg_xyz": [
+   57.917,
+   -45.185,
+   24.688
+  ],
+  "scale": 0.9296
+ },
+ {
+  "mesh": "SM_FlowerPetal_C",
+  "pos_m": [
+   1.0471,
+   -0.2666,
+   4.0331
+  ],
+  "rot_euler_deg_xyz": [
+   139.678,
+   -72.204,
+   9.885
+  ],
+  "scale": 0.9146
+ },
+ {
+  "mesh": "SM_FlowerPetal_C",
+  "pos_m": [
+   1.0279,
+   -0.3749,
+   4.0372
+  ],
+  "rot_euler_deg_xyz": [
+   -120.925,
+   -68.215,
+   -36.275
+  ],
+  "scale": 1.0366
+ },
+ {
+  "mesh": "SM_FlowerPetal_C",
+  "pos_m": [
+   1.0912,
+   -0.4441,
+   3.9798
+  ],
+  "rot_euler_deg_xyz": [
+   -63.287,
+   -47.954,
+   -41.298
+  ],
+  "scale": 0.9922
+ },
+ {
+  "mesh": "SM_FlowerPetal_C",
+  "pos_m": [
+   1.1737,
+   -0.4052,
+   3.9183
+  ],
+  "rot_euler_deg_xyz": [
+   -35.671,
+   -29.967,
+   -18.233
+  ],
+  "scale": 1.0945
+ }
+]

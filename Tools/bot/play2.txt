@@ -1,0 +1,48 @@
+exec r.ScreenPercentage 100
+wait 3
+rec play2
+wait .5
+mark can
+size 1.65
+tele 3150 550 700
+view 180 -12 620
+wait 1.2
+down RightMouseButton
+wait .4
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 9
+mark honey
+essence 1
+view 20 -12 420
+tele -1350 -560 90
+wait 1.5
+mark frost
+tele -1350 -560 260
+essence 2
+wait 2
+mark glow
+essence 3
+wait 1.5
+essence 0
+mark snail
+tele -500 -520 80
+view 100 -10 500
+down W
+wait 1.2
+up W
+wait 1.5
+mark louse
+goto 1200 -900 60 5
+wait 4
+mark beetle
+tele -3500 300 -2720
+view 215 -10 620
+wait 6
+down A
+wait 5
+up A
+wait 6
+stoprec
+quit

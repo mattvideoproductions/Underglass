@@ -1,0 +1,31 @@
+wait 4
+shot 1_spawn
+tele -300 -500 60
+view 40 -8 420
+wait 2.5
+shot 2_bench
+view 200 -4 420
+wait 1.5
+shot 3_bench_rev
+tele -1500 700 -1750
+view 70 -6 420
+wait 2.5
+shot 4_shelf
+essence 1
+wait 1
+shot 5_honey
+essence 2
+wait 1
+shot 6_frost
+essence 0
+tele -4100 1500 -2720
+view 250 -4 420
+wait 2.5
+shot 7_floor
+size 1.7
+wait 3
+shot 8_big
+down Q
+wait 1.5
+shot 9_puddle
+quit

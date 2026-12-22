@@ -1,0 +1,37 @@
+exec r.ScreenPercentage 30
+wait 5
+probe can_up
+size 1.1
+tele 2890 534 760
+wait 2
+probe size
+probe can_up
+view 180 6 620
+wait 1
+down RightMouseButton
+wait .3
+aim 1
+wait .4
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 2.5
+probe can_up
+shot a
+expect done0 1 3
+tele 2890 534 760
+wait 2
+view 180 6 620
+wait 1
+down RightMouseButton
+wait .3
+aim 1
+wait .4
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 2.5
+probe can_up
+shot b
+expect done0 1 6
+quit

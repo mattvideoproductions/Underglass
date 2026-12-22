@@ -1,0 +1,80 @@
+exec r.ScreenPercentage 100
+wait 3
+leafclear
+size 1
+leafspawn -2250 0 6 160 0.8
+leafspawn -2080 110 6 207 0.8
+leafspawn -2020 -120 6 254 0.8
+leafspawn -1850 20 6 301 0.8
+leafspawn -1730 130 6 348 0.8
+leafspawn -1690 -90 6 395 0.8
+tele -2560 -300 70
+view 0 -30 360
+leafspawn -2250 -300 6 30 0.95
+leafspawn -2050 -330 6 -70 0.85
+wait 1
+rec touch_leaves
+wait .8
+essence 2 30
+wait .5
+down W
+wait .8
+up W
+wait 1.6
+essence 0
+tele -2560 0 70
+view 0 -30 360
+wait 1
+wait 1
+tap W .12
+wait .3
+tap W .12
+wait .3
+tap W .12
+wait .3
+down W
+wait .55
+up W
+wait .7
+down S
+wait .6
+up S
+wait .7
+down W
+wait .6
+up W
+wait .5
+tap SpaceBar .4
+wait 1.3
+down S
+wait .6
+up S
+wait .8
+essence 1 9
+down W
+wait .9
+up W
+wait 1.2
+down S
+wait .5
+up S
+wait 1.4
+essence 0
+down R
+wait .6
+up R
+wait 1.6
+tele -2900 0 150
+size 2
+wait .8
+leafspawn -2250 0 6 20 0.8
+leafspawn -2080 110 6 67 0.8
+leafspawn -2020 -120 6 114 0.8
+leafspawn -1850 20 6 161 0.8
+view 0 -32 420
+down W
+wait 1.3
+up W
+wait 1.6
+stoprec
+quit

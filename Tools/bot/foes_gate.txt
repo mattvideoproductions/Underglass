@@ -1,0 +1,334 @@
+# The two hunters' gate. tele / foes_* / size / essence set a scene; everything claimed is then caused by keys.
+# Arena: the open floor beyond the bench at (-5000,-3000). The camera looks +X from behind the jelly (view 0),
+# so a spider placed at -X of the jelly is out of sight.
+exec r.ScreenPercentage 60
+wait 3
+foes_arm
+view 0 -14 700
+tele -5000 -3000 -2740
+wait 1
+mark hit1
+foes_spider -5480 -3000 -2700 0
+expect spider_crouching 1 30
+expect spider_ends 1 4
+expect spider_hits 1 .1
+wait 1
+mark off_clench
+down R
+expect spider_offs 1 3
+up R
+wait 4
+probe size
+probe bits
+mark hit2
+tele -5000 -5250 -2740
+size 1
+wait .8
+foes_spider -5480 -4950 -2700 0
+expect spider_crouching 1 30
+expect spider_ends 2 4
+wait .8
+probe spider_hits
+mark off_wall
+tele -5000 -4950 -2740
+wait .3
+view 270 -14 700
+down W
+wait 1.9
+down SpaceBar
+wait .3
+up SpaceBar
+wait 1.0
+up W
+probe spider_offs
+probe spider_offmask
+view 0 -14 700
+wait 6
+mark hit3
+tele -5000 -3000 -2740
+size 1
+wait .8
+foes_spider -5480 -3000 -2700 0
+expect spider_crouching 1 30
+expect spider_ends 3 4
+wait .8
+probe spider_hits
+mark off_honey
+essence 1 12
+expect spider_offs 3 4
+wait 8
+mark hit4
+tele -5000 -3000 -2740
+essence 0 0
+size 1
+wait .8
+foes_spider -5480 -3000 -2700 0
+expect spider_crouching 1 30
+expect spider_ends 4 4
+wait .8
+probe spider_hits
+mark off_frost
+essence 2 8
+expect spider_offs 4 3
+wait 2
+essence 0 0
+wait 6
+mark hit5
+tele -5000 -3000 -2740
+size 1
+wait .8
+foes_spider -5480 -3000 -2700 0
+expect spider_crouching 1 30
+expect spider_ends 5 4
+wait .8
+probe spider_hits
+mark off_puddle
+down Q
+expect spider_offs 5 4
+up Q
+wait 3
+probe spider_offmask
+probe spider_tell
+# ---- rolls aside at the tell
+mark miss1
+tele -5000 -3000 -2740
+size 1
+wait .8
+foes_spider -5480 -3000 -2700 0
+expect spider_crouching 1 30
+down D
+wait 1.3
+up D
+wait 2.5
+probe spider_misses
+mark miss2
+tele -5000 -3000 -2740
+size 1
+wait .8
+foes_spider -5480 -3000 -2700 0
+expect spider_crouching 1 30
+down A
+wait 1.3
+up A
+wait 2.5
+probe spider_misses
+mark miss3
+tele -5000 -3000 -2740
+size 1
+wait .8
+foes_spider -5480 -3000 -2700 0
+expect spider_crouching 1 30
+down D
+wait 1.3
+up D
+wait 2.5
+probe spider_misses
+mark miss4
+tele -5000 -3000 -2740
+size 1
+wait .8
+foes_spider -5480 -3000 -2700 0
+expect spider_crouching 1 30
+down A
+wait 1.3
+up A
+wait 2.5
+probe spider_misses
+mark miss5
+tele -5000 -3000 -2740
+size 1
+wait .8
+foes_spider -5480 -3000 -2700 0
+expect spider_crouching 1 30
+down D
+wait 1.3
+up D
+wait 2.5
+probe spider_misses
+probe spider_hits
+# ---- watched: she does not move a hair
+mark watched
+tele -5000 -3000 -2740
+size 1
+wait .8
+foes_spider -4450 -3000 -2700 180
+wait 7
+probe spider_state
+probe spider_watchmove
+probe spider_pounces
+# ---- ram her
+mark ram
+tele -5100 -3000 -2740
+wait .3
+foes_spider -4550 -3000 -2700 180
+wait 1
+down W
+wait 1.0
+up W
+expect spider_tumbles 1 2
+expect spider_state 8 3
+shot onback
+wait 4
+probe spider_up
+probe spider_state
+# ---- sizes
+mark size2
+tele -5000 -3000 -2740
+size 2
+wait 3
+foes_spider -4550 -3000 -2700 180
+wait 5
+probe spider_state
+probe spider_dist
+mark size4
+size 4
+wait 4
+probe spider_state
+probe spider_dist
+wait 3
+probe spider_dist
+size 1
+wait 2
+# ---- Old Hundred follows a trail
+mark trail
+tele -5750 2900 -2740
+size 1
+wait .5
+foes_cent -5250 2760 -2700 0
+wait 1.5
+view 0 -14 700
+down W
+wait 2.0
+up W
+view 270 -14 700
+down W
+wait .9
+up W
+view 0 -14 700
+down W
+wait 2.7
+up W
+wait .5
+tele -1000 5200 -2740
+expect cent_followed 3000 25
+probe cent_err
+probe cent_followed
+probe cent_lost
+mark water
+tele -5750 2900 -2740
+wait .5
+foes_cent -5250 2760 -2700 0
+foes_water -3900 2900 -2800 260
+wait 1.5
+view 0 -14 700
+down W
+wait 3
+up W
+tele -1000 5200 -2740
+expect cent_lost 2 20
+probe cent_x
+mark glow
+tele -5150 -1500 -2740
+foes_cent -5400 -1500 -2700 0
+wait 1
+essence 3 10
+expect cent_flinch 1 8
+essence 0 0
+mark slam
+tele -5000 -1500 -2740
+wait 3
+foes_cent -5300 -1500 -2700 0
+foes_cstate 1
+wait 2
+foes_hold 1
+down SpaceBar
+wait 1.2
+up SpaceBar
+expect cent_curls 1 3
+foes_hold 0
+wait 5
+mark whip
+foes_cent -5000 -1500 -2700 0
+foes_cstate 1
+wait 3
+foes_hold 1
+goto -5100 -1800 -2760 2
+wait 1
+probe cent_x
+probe cent_y
+probe cent_whips
+mark bite
+foes_hold 0
+tele -5000 -600 -2740
+size 1
+wait 1
+foes_cent -5250 -600 -2700 0
+expect cent_bites 1 25
+probe size
+probe cent_tell
+probe bits
+shot bitten
+mark pin
+size 2
+wait 4
+size 4
+wait 6
+probe size
+foes_cent -5200 -1500 -2700 0
+foes_cstate 1
+wait 2.5
+foes_hold 1
+tele -5200 -1500 -2500
+wait 1
+foes_hold 0
+wait 6
+probe cent_state
+probe size
+size 1
+wait 2
+# ---- three minutes of both of them living, the jelly about the place
+mark soak
+tele -1500 -500 -2740
+foes_cent -1000 -800 -2700 20
+foes_spider -1500 200 -2700 0
+view 0 -14 700
+down W
+wait 1.5
+up W
+wait 25
+view 90 -14 700
+down W
+wait 1.5
+up W
+wait 25
+view 180 -14 700
+down W
+wait 1.5
+up W
+wait 30
+view 270 -14 700
+down W
+wait 1.5
+up W
+wait 30
+view 0 -14 700
+perf foes
+wait 10
+perfend
+wait 30
+down SpaceBar
+wait .6
+up SpaceBar
+wait 25
+probe spider_overlaps
+probe cent_overlap
+probe cent_samples
+probe attack_gap
+probe foes_ms
+probe spider_states
+probe cent_states
+probe spider_acts
+probe cent_acts
+probe spider_shadows
+probe cent_meals
+quit

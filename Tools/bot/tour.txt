@@ -1,0 +1,87 @@
+# every zone once, as a player sees it and from a wide seat, with speed measured in each
+exec r.VSync 0
+exec t.MaxFPS 0
+exec r.ScreenPercentage 60
+wait 4
+cam -34 -13 9 32 -12 62 24
+wait 1
+shot a_bench_wide
+wait .2
+cam 31 9 8 190 -10 62 26
+wait 1
+shot a_bench_back
+wait .2
+nocam
+tele -1700 -300 120
+view 170 -14 620
+perf
+wait 3
+perfend bench
+shot b_bee
+tele 900 -200 120
+view 20 -14 620
+wait 1.5
+shot b_tenant
+cam 19 -14 -14 270 -24 62 22
+wait 1.5
+shot c_village_wide
+wait .2
+nocam
+tele 1800 -1750 -2650
+view -90 -10 620
+perf
+wait 3
+perfend village
+shot c_village_player
+down W
+wait 2.2
+up W
+wait 1.2
+shot c_village_in
+cam 10 44 14 -25 -14 64 28
+wait 1
+shot d_tree_wide
+wait .2
+nocam
+tele 3300 2600 -2500
+view 70 2 620
+perf
+wait 3
+perfend tree
+shot d_tree_player
+tele 5500 -300 800
+view 250 -10 620
+wait 1.5
+perf
+wait 3
+perfend terrace
+shot e_chimes
+cam 66 0 26 200 -30 65 24
+wait .6
+shot e_terrace_wide
+nocam
+tele -4300 900 -2700
+view 90 -8 620
+perf
+wait 3
+perfend floor
+shot f_floor
+tele -900 -300 -2700
+view 20 -8 560
+perf
+wait 3
+perfend under
+shot g_under
+cam 0 40 24 270 -28 78 60
+wait 1
+shot h_house
+cam -60 -40 20 35 -18 78 60
+wait 1
+shot h_house2
+cam 60 -40 8 135 -14 75 60
+wait 1
+shot h_house3
+cam -40 40 -2 -40 -16 75 60
+wait 1
+shot h_house4
+quit

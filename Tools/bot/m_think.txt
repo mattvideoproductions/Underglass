@@ -1,0 +1,30 @@
+# thoughts in the corner: a goal, some notes, the bubbles they leave, TAB opens them
+ui 1
+exec r.ScreenPercentage 100
+page 1
+wait 5
+rec think
+wait 2
+shot a_say
+wait 9
+shot b_kept
+down W
+wait 2.2
+up W
+essence 1
+wait 2.5
+shot c_note
+wait 12
+shot d_row
+essence 2
+wait 3
+shot e_ice
+wait 9
+down Tab
+wait 1.4
+shot f_tab
+up Tab
+wait 1.5
+shot g_closed
+stoprec
+quit

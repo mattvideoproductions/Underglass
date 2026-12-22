@@ -1,0 +1,60 @@
+# two clips: nudge against ram for each. "follow" is only the film camera.
+exec r.ScreenPercentage 100
+wait 3
+beeready -2050 -620 90
+beejobset 1
+tele -2420 -620 60
+view 0 -16 520
+wait 4
+tele -2250 -620 50
+wait .5
+follow 1 75 20 430 36
+wait .5
+rec bee
+wait 1
+down W
+wait .3
+up W
+wait 2.2
+down S
+wait .9
+up S
+wait .7
+down W
+wait 1.1
+up W
+wait 5.5
+down E
+wait .8
+up E
+down W
+wait 4.5
+up W
+stoprec
+follow 0
+tele 1500 500 60
+wait 1
+antsreset 1
+tele -1500 -740 60
+view 0 -16 560
+wait 5
+tele -1000 -740 55
+follow 2 78 30 640 38
+wait .6
+rec ants
+wait 2.5
+down W
+wait .35
+up W
+wait 2.5
+down S
+wait 1.0
+up S
+wait .6
+down W
+wait 1.6
+up W
+wait 7
+stoprec
+follow 0
+quit

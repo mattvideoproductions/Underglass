@@ -1,0 +1,20 @@
+# up a table leg and over the lip of the top, holding only W, as he did and fell twice
+wait 2
+size 1.15
+tele -2450 2290 -2740
+view 90 -8 560
+wait 1.5
+rec lip
+down W
+expect vaults 1 14
+wait 1.2
+shot over
+wait 1
+up W
+expect z -420 3
+wait 1
+shot top
+probe z
+stoprec
+# the same with a marble inside
+quit

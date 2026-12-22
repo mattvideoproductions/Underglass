@@ -1,0 +1,193 @@
+# the whole game, one life: waking to the paper boat. Real keys and mouse only: no tele, no size, no essence, no complete.
+wait 3
+exec r.ScreenPercentage 40
+ui 1
+shot a_wake
+wait 5
+shot b_story
+ltwalk -7060 -2460 5
+expect ltthere 0 5.5
+ltwalk -6920 -2540 5
+expect ltthere 0 5.5
+ltwalk -6780 -2660 5
+expect ltthere 0 5.5
+ltwalk -6640 -2640 5
+expect ltthere 0 5.5
+ltwalk -6500 -2460 5
+expect ltthere 0 5.5
+ltwalk -5950 -2750 5
+expect ltthere 0 5.5
+ltwalk -5600 -2400 5
+expect ltthere 0 5.5
+ltwalk -5100 -2980 5
+expect ltthere 0 5.5
+ltwalk -4100 -3150 5
+expect ltthere 0 5.5
+ltwalk -4800 -3350 5
+expect ltthere 0 5.5
+ltwalk -5500 -3150 5
+expect ltthere 0 5.5
+ltwalk -5900 -2900 5
+expect ltthere 0 5.5
+ltwalk -6500 -3200 5
+expect ltthere 0 5.5
+ltwalk -7000 -2850 5
+expect ltthere 0 5.5
+ltwalk -6900 -2350 5
+expect ltthere 0 5.5
+ltwalk -6000 -2400 5
+expect ltthere 0 5.5
+ltwalk -5700 -2400 5
+expect ltthere 0 5.5
+ltwalk -5100 -2700 5
+expect ltthere 0 5.5
+ltwalk -4200 -3150 5
+expect ltthere 0 5.5
+ltwalk -3650 -3050 5
+expect ltthere 0 5.5
+ltwalk -3300 -3300 5
+expect ltthere 0 5.5
+ltwalk -2850 -2750 5
+expect ltthere 0 5.5
+ltwalk -3700 -2800 5
+expect ltthere 0 5.5
+probe size
+ltwalk -2500 -3250 6
+expect ltthere 0 6.5
+ltwalk -2100 -3100 4
+expect ltthere 0 4.5
+view 90 0 560
+down W
+wait 1.5
+probe z
+wait 1.2
+shot c_climb
+probe z
+wait 1
+up W
+wait .5
+probe z
+shot d_top
+ltwalk -1900 -2200 5
+expect ltthere 0 5.5
+ltwalk -1900 -2050 4
+expect ltthere 0 4.5
+probe z
+view 180 6 620
+wait 1
+down RightMouseButton
+wait .3
+aim 1
+wait .4
+shot e_can
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+expect done0 1 12
+wait 13
+shot e_after
+ltwalk -1700 -2900 5
+expect ltthere 1 5.5
+ltwalk -1100 -2880 5
+expect ltthere 1 5.5
+ltwalk -170 -2700 5
+expect ltthere 1 5.5
+ltwalk -170 -1250 6
+expect ltthere 1 7.5
+shot b_books
+probe z
+view 0 -8 620
+ltwalk 700 -1250 8
+wait 2
+shot c_climb
+expect ltthere 1 8.5
+probe z
+ltwalk 1960 -1250 12
+expect ltthere 1 12.5
+wait .4
+shot d_top
+probe x
+probe y
+probe z
+ltwalk 1960 -1700 5
+expect ltthere 1 5.5
+ltwalk 2100 -2560 5
+wait 2.5
+probe y
+cam 52 -14 24 30 -10 70 40
+wait .3
+shot e_shelf
+nocam
+wait .3
+shot f_mint
+probe x
+probe z
+facegoal 1 -14
+wait .3
+wait .3
+down RightMouseButton
+wait .3
+aim .8
+wait .3
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 1.5
+facegoal 1 -14
+wait .3
+wait .3
+down RightMouseButton
+wait .3
+aim .8
+wait .3
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+wait 1.5
+expect done1 1 6
+probe z
+wait 10
+shot h_memory
+wait 3
+wait 12
+ltwalk -2400 -4600 24
+expect ltthere 1 25
+ltwalk -4800 -4500 18
+expect ltthere 1 18.5
+shot m_floor
+ltwalk -8300 -4700 20
+expect ltthere 1 20.5
+probe x
+probe y
+ltwalk -8700 -4000 5
+expect beetle 1 6
+shot b_beetle
+wait 4
+ltlure 150
+expect rams 3 150
+expect done2 1 3
+shot d_pipe
+wait 26
+ltwalk -9600 -2600 6
+expect ltthere 0 6.5
+goto -6200 2000 -2740 14
+view -90 -8 620
+down W
+wait 1
+probe x
+probe z
+shot e_fountain
+wait 3
+up W
+probe x
+probe z
+expect done3 1 20
+wait 13.5
+shot f_door
+wait 12
+shot g_pip
+wait 7
+shot h_boat
+wait 9
+shot i_title
+quit

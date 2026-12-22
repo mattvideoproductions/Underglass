@@ -1,0 +1,83 @@
+# the chain, the bee and the row again, with ears that follow the camera
+ui 0
+exec r.ScreenPercentage 100
+wait 3
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+rec chain
+wait .8
+goto 220 3300 -80 3
+tele 900 2500 -340
+mc_cam 1
+wait 17.5
+stoprec
+mc_cam 0
+probe mc_stage
+beeready -2050 -620 90
+beejobset 1
+tele -2420 -620 60
+view 0 -16 520
+wait 4
+tele -2250 -620 50
+wait .5
+follow 1 75 20 430 36
+wait .5
+rec bee
+wait 1
+down W
+wait .3
+up W
+wait 2.2
+down S
+wait .9
+up S
+wait .7
+down W
+wait 1.1
+up W
+wait 5.5
+down E
+wait .8
+up E
+follow 0
+foes_arm
+view 180 -16 650
+tele 900 120 70
+size 1
+foes_spider 1360 120 40 180
+rec spider
+wait 9
+stoprec
+follow 0
+tele 1800 -1750 -2650
+view -90 -10 620
+wait 1.5
+rec village
+wait 1
+down W
+wait 2.2
+up W
+wait 1
+look 50 0 1.5
+wait 2.2
+look -90 0 2
+wait 2.4
+cam 19 -14 -14 270 -24 62 22
+wait 3.5
+nocam
+stoprec
+quit

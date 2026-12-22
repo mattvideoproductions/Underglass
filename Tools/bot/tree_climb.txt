@@ -1,0 +1,553 @@
+# five key-driven climbs: bench edge -> limb 0 tip -> up the spiral -> nest. tree_leap only turns the camera and sets aim power (mouse work); Space launches.
+exec r.ScreenPercentage 50
+wait 3
+mark try0
+tele 2930 1150 60
+view 70 -10 800
+wait 1
+tree_mark
+tree_leap 0 .93
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 0 .93
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+goto 3360 2240 0 5
+goto 3575 2740 0 5
+wait .6
+tree_dump
+tree_leap 2 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 2 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 3 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 3 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 4 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 4 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 5 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 5 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 6 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 6 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 7 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 7 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 8 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 8 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 9 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 9 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+probe tree_top
+view 250 -18 900
+wait 1
+shot nest_view
+view 70 -10 800
+mark try1
+tele 2930 1150 60
+view 70 -10 800
+wait 1
+tree_mark
+tree_leap 0 .93
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 0 .93
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+goto 3360 2240 0 5
+goto 3575 2740 0 5
+wait .6
+tree_dump
+tree_leap 2 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 2 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 3 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 3 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 4 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 4 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 5 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 5 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 6 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 6 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 7 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 7 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 8 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 8 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 9 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 9 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+probe tree_top
+mark try2
+tele 2930 1150 60
+view 70 -10 800
+wait 1
+tree_mark
+tree_leap 0 .93
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 0 .93
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+goto 3360 2240 0 5
+goto 3575 2740 0 5
+wait .6
+tree_dump
+tree_leap 2 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 2 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 3 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 3 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 4 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 4 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 5 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 5 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 6 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 6 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 7 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 7 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 8 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 8 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 9 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 9 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+probe tree_top
+mark try3
+tele 2930 1150 60
+view 70 -10 800
+wait 1
+tree_mark
+tree_leap 0 .93
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 0 .93
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+goto 3360 2240 0 5
+goto 3575 2740 0 5
+wait .6
+tree_dump
+tree_leap 2 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 2 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 3 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 3 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 4 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 4 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 5 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 5 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 6 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 6 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 7 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 7 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 8 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 8 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 9 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 9 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+probe tree_top
+mark try4
+tele 2930 1150 60
+view 70 -10 800
+wait 1
+tree_mark
+tree_leap 0 .93
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 0 .93
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+goto 3360 2240 0 5
+goto 3575 2740 0 5
+wait .6
+tree_dump
+tree_leap 2 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 2 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 3 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 3 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 4 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 4 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 5 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 5 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 6 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 6 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 7 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 7 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 8 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 8 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+tree_leap 9 .17
+wait .5
+down RightMouseButton
+wait .25
+tree_leap 9 .17
+wait .1
+tap SpaceBar .05
+wait .2
+up RightMouseButton
+wait 2.6
+tree_dump
+probe tree_top
+quit

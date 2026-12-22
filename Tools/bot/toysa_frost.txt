@@ -1,0 +1,20 @@
+exec r.ScreenPercentage 60
+wait 4
+essence 2 60
+tele -1065 300 -1340
+view 90 -40 520
+wait .2
+wait 1.5
+probe jar_open
+shot f_crack
+cam -10.8 -.4 -15.8 90 -24 55 4
+wait .3
+shot f_shards
+wait 1
+shot f_shards2
+nocam
+probe jar_open
+wait 5
+probe ff_out
+shot f_after
+quit

@@ -1,0 +1,49 @@
+# Sound gate: real keys on the bench, terrace and under it; every sound is logged, and the wrapper renders in-engine.
+exec r.ScreenPercentage 60
+wait 3
+soundprobe 1
+soundstart
+mark walk
+view 0 -14 560
+down W
+wait 1.6
+tap SpaceBar .06
+wait 1.4
+up W
+down D
+wait 1.2
+up D
+tap R .4
+wait .8
+down Q
+wait 1.2
+up Q
+wait 1.4
+mark big
+size 4
+wait 1
+down W
+wait 1.5
+tap SpaceBar .2
+wait 1.8
+up W
+size 1
+wait 1
+mark under
+tele -1500 -500 -1600
+wait 1
+down W
+wait 2
+tap SpaceBar .1
+wait 2
+up W
+mark terrace
+tele 6000 -600 1400
+wait 1
+down W
+wait 2.5
+up W
+soundstop
+expect sounds 12 1
+soundreport
+quit

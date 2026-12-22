@@ -1,0 +1,90 @@
+mark set
+tele 0 -900 60
+rec verbs
+view 0 -12 520
+wait .5
+mark rest
+wait 1.2
+mark roll
+down W
+wait 2.2
+up W
+mark coast
+wait 1.6
+mark set
+tele 0 0 60
+view 0 -10 520
+wait .8
+mark jump
+tap SpaceBar .1
+wait 1.8
+mark set
+tele 400 420 60
+view 0 -12 560
+wait .5
+mark ram
+down W
+wait 1.6
+up W
+wait .6
+mark set
+tele 200 940 60
+view 0 -12 560
+wait .4
+mark props
+down W
+wait 1.5
+up W
+wait 1
+mark set
+tele -1150 720 60
+view 0 -10 620
+wait .4
+mark domino
+down W
+wait 1.2
+up W
+wait 1.5
+mark set
+tele 0 1230 60
+view 90 -4 620
+wait .5
+mark climb
+down W
+wait 2.6
+up W
+mark wallrest
+wait .8
+mark set
+tele -1500 0 60
+view 60 6 640
+wait .6
+mark hang
+down E
+tap SpaceBar .4
+wait 3.6
+up E
+mark drop
+wait 1.8
+mark set
+tele 0 -300 60
+view 30 -16 480
+wait .6
+mark puddle
+down Q
+wait 1.8
+up Q
+mark reform
+wait 1.4
+mark set
+view 40 14 560
+wait .3
+mark launch
+down RightMouseButton
+tap MouseScrollUp .05
+wait .9
+tap SpaceBar .1
+wait .15
+up RightMouseButton
+wait 2.6
+quit

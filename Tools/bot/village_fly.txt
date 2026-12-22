@@ -1,0 +1,13 @@
+# TEST reel: 25 s round Thimble Row by day, the lamps coming on half way
+wait 2
+tele 2350 -3140 -2690
+view -90 -18 620
+wait 5
+village_fly 25
+wait .1
+rec village_fly
+wait 14
+village_dusk
+wait 11
+stoprec
+quit

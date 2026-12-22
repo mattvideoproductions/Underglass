@@ -1,0 +1,40 @@
+# frozen: is he easy to see, can he stop, and does holding R thaw him early
+wait 2
+tele -900 -150 90
+view 0 -14 420
+wait 1.5
+essence 2
+wait 1.6
+shot ice_sun
+tele 300 -100 -2740
+wait 1
+view 30 -12 460
+wait 1.2
+shot ice_shade
+expect essence 2 2
+down W
+wait 1
+up W
+wait 1.6
+probe speed
+down R
+wait 1.8
+up R
+probe essence
+shot thawed
+size 1
+# the hoop, seen from the ground as a player comes to it
+tele 2900 -3230 -2700
+view 270 -10 620
+wait 3.5
+shot hoop
+expect village_rings 0 1
+tele 1620 -3150 -2700
+view 270 -10 620
+wait 3
+shot shops
+tele 580 -3010 -2700
+view 200 -14 560
+wait 3
+shot parcel
+quit

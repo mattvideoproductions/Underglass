@@ -1,0 +1,105 @@
+exec r.ScreenPercentage 67
+wait 4
+ltreset
+size 1
+tele 5150 4600 -2740
+view 0 -18 640
+wait 1.5
+rec film1
+wait 1
+ltwalk 720 2100 8
+expect ltthere 0 9
+wait 2
+shot s1_candle
+wait 1.5
+stoprec
+ltreset
+size 1
+tele 7360 4480 -2740
+view 120 -20 640
+wait 1.5
+ltwalk 2310 2075 8
+expect ltthere 0 9
+cam 80 52 -20 -135 -26 80 10
+wait .3
+rec film2
+ltwalk 2238 2093 4
+expect ltthere 0 5
+ltwalk 2163 2136 4
+expect ltthere 0 5
+ltwalk 2118 2190 4
+expect ltthere 0 5
+ltwalk 1900 2150 4
+expect ltthere 0 5
+wait 4
+shot s2_leaves
+stoprec
+nocam
+ltreset
+size 1
+tele 7550 3750 -2740
+view -38 -20 640
+wait 1.5
+cam 66 39 -20 -42 -24 85 14
+wait .3
+rec film3
+ltwalk 3131 775 8
+expect ltthere 0 9
+wait 1
+ltwalk 2983 410 8
+expect ltthere 0 9
+wait 1
+ltwalk 2665 178 8
+expect ltthere 0 9
+wait 1
+shot s3_prism
+wait 1
+stoprec
+nocam
+ltreset
+size 1
+tele 5800 3400 -2740
+view 180 -20 640
+wait 1.5
+down R
+wait 5.5
+up R
+wait .5
+ltwalk 700 840 8
+expect ltthere 0 9
+ltwalk 330 860 8
+expect ltthere 0 9
+ltwalk 230 1080 8
+expect ltthere 0 9
+cam 51.6 35.3 -22.5 146 -14 62 4
+wait .3
+shot s4_crack
+nocam
+ltwalk 90 1110 5
+expect ltthere 0 6
+wait .6
+ltwalk 250 1150 5
+expect ltthere 0 6
+ltwalk 480 1240 5
+expect ltthere 0 6
+wait 9
+ltwalk 1000 1300 8
+expect ltthere 0 9
+ltwalk 1080 800 8
+expect ltthere 0 9
+cam 62 27 -21 160 -14 85 12
+wait .3
+rec film4
+ltwalk 900 500 6
+expect ltthere 0 7
+wait 2
+shot s5_wax
+wait 4
+shot s6_flakes
+wait 5
+shot s7_sun
+stoprec
+cam 40 12 -10 40 -14 75 30
+wait 1.5
+shot s8_outside
+quit

@@ -1,0 +1,34 @@
+# can you walk to the chain machine from the bench with keys only?
+wait 3
+tele 300 900 80
+rec reach
+wait 1
+ltwalk -3900 -1330 6
+expect ltthere 0 7
+probe z
+ltwalk -3900 -700 8
+expect ltthere 0 9
+shot a_plank
+probe z
+ltwalk -3950 200 9
+expect ltthere 0 10
+shot b_desk
+probe z
+ltwalk -3950 700 6
+expect ltthere 0 7
+view 180 -14 620
+wait .4
+down W
+wait 3.5
+shot c_books
+probe z
+wait 2
+probe z
+wait 1.5
+up W
+shot d_after
+wait 13
+probe mc_stage
+stoprec
+shot e_chain
+quit

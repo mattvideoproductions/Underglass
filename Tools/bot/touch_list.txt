@@ -1,0 +1,4 @@
+exec r.ScreenPercentage 50
+wait 3
+touchlist
+quit

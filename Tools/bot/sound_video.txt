@@ -1,0 +1,105 @@
+# The owner's 40 s: every sound is caused by the body and what it meets (tele only sets each scene). Then: python Tools/audio/wave2_video.py
+exec r.ScreenPercentage 80
+wait 3
+view 6 -16 600
+tele -2750 100 110
+wait 1.5
+rec take
+soundstart
+# wake, roll over the planks to the marbles, hop
+down W
+wait .9
+tap SpaceBar .05
+wait 1.4
+up W
+wait .4
+down D
+wait .8
+up D
+wait .8
+down A
+wait .7
+up A
+wait 1
+# through the row of plant labels
+tele -3200 470 90
+view 16 -20 620
+wait .7
+down W
+wait 1.3
+up W
+wait 1
+# jar and pot: a leap among glass and clay
+tele -1150 -300 90
+view -5 -16 620
+wait .6
+down W
+wait .7
+tap SpaceBar .25
+wait 1.6
+up W
+wait .8
+# mushrooms
+tele 30 -110 90
+view -2 -18 640
+wait .5
+down W
+wait .45
+tap SpaceBar .05
+wait 1.1
+up W
+wait 1
+down S
+wait .5
+up S
+tap SpaceBar .35
+wait 2
+# melt and gather, clench
+tele -900 100 90
+view 0 -20 480
+wait .5
+down Q
+wait 1.5
+up Q
+wait 1.5
+tap R .5
+wait .8
+# the big one
+mark big
+tele -2100 -200 200
+view 3 -20 900
+size 4
+wait 1.4
+down W
+wait 1
+tap SpaceBar .35
+wait 1.9
+up W
+wait .6
+size 1
+wait .8
+# frost: hard and heavy onto a pot
+essence 2 12
+view 0 -24 600
+tele -1450 -325 650
+wait 2.4
+essence 0
+# off the bench into the dark
+mark under
+tele -900 -300 -1500
+view 20 -10 560
+wait .8
+down W
+wait 1.6
+tap SpaceBar .1
+wait 1.6
+up W
+wait .5
+down D
+wait 1
+up D
+tap SpaceBar .3
+wait 2
+soundstop
+stoprec
+quit

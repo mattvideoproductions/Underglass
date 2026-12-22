@@ -1,0 +1,8 @@
+exec r.ScreenPercentage 60
+wait 4
+tele 1800 -1750 -2650
+view -90 -10 620
+wait 2
+exec stat dumpave -num=120 -ms=0.3
+wait 3
+quit

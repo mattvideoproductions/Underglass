@@ -1,0 +1,21 @@
+wait 1
+view 200 -10 260
+mat Scat .008
+wait .6
+shot 1
+mat Scat .004
+wait .6
+shot 2
+mat Sigma .032 .0052 .034
+wait .6
+shot 3
+mat Scat .007
+wait .6
+shot 4
+view 25 -12 260
+wait .8
+shot 5
+view 320 -6 260
+wait .8
+shot 6
+quit

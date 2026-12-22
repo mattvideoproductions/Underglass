@@ -1,0 +1,59 @@
+wait 3
+mc_cam 0
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+rec chain
+wait .8
+goto 220 3300 -80 3
+tele 900 2500 -340
+mc_cam 1
+wait 9
+shot mid
+wait 10
+stoprec
+mc_cam 0
+tele 900 2500 -340
+mc_log
+shot wide
+cam -8.8 22 -1 90 -30 50 5
+wait .4
+shot reward
+cam -9.7 22 -2.2 90 -24 45 4
+wait .4
+shot seed
+cam -26.8 28.5 -2.2 90 -20 55 6
+wait .4
+shot cap
+cam -31.5 33 -3.5 0 -5 50 6
+wait .4
+shot capside
+cam -23.5 25 0.3 90 -16 55 7
+wait .4
+shot cogs
+cam -21.5 22.5 -1.2 90 -20 50 5
+wait .4
+shot latch
+cam -14.5 20.5 -1.2 90 -22 60 7
+wait .4
+shot row
+cam 8 24.5 -2 120 -12 55 6
+wait .4
+shot bell
+cam 6.5 28 0.5 140 -22 60 8
+wait .4
+shot books
+quit

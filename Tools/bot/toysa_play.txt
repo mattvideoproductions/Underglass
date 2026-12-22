@@ -1,0 +1,192 @@
+exec r.ScreenPercentage 60
+wait 4
+mark marble
+tele 5262 -1360 575
+view 0 -12 560
+wait 1
+down W
+wait .9
+up W
+wait 1.2
+probe chime
+probe chime2
+shot p_marble
+mark small_jump
+size .6
+tele 5440 -1180 550
+wait 1.5
+tap SpaceBar .2
+wait .25
+shot p_small
+wait 1
+probe chime3
+size 1
+mark glow
+essence 3 30
+tele 5270 -1010 575
+wait 1
+down W
+wait .7
+up W
+wait .4
+cam 53.4 -10.1 6.9 0 -6 50 2.0
+shot p_glow
+nocam
+probe gift_dew
+wait 1
+mark frost
+essence 2 30
+tele 5270 -1350 575
+wait 1
+down W
+wait .8
+up W
+wait .3
+shot p_frost
+essence 0
+wait 1
+mark honey
+essence 1 40
+tele 5420 -1180 560
+view 0 -8 560
+wait 1
+down E
+tap SpaceBar .2
+down W
+wait .6
+up W
+wait 1.2
+probe chime_hung
+shot p_honey
+down S
+wait .6
+shot p_honey_pull
+probe chime_hung
+probe chime_maxang
+up S
+up E
+essence 0
+wait 1
+mark post
+tele 5300 -725 575
+view 0 -12 600
+wait 1
+down W
+wait .9
+up W
+wait .3
+shot p_post
+probe chime_maxang
+wait 1
+mark big
+size 4
+tele 5300 -1180 760
+view 0 -14 700
+wait 1.5
+down W
+wait 1
+up W
+shot p_big
+probe chime_maxang
+probe chime_nan
+probe gift_dew
+size 1
+wait 1
+mark jar_look
+tele -1640 300 -1745
+view 0 -16 480
+wait 3
+shot p_jar_near
+cam -10.6 -.6 -16.0 90 -18 55 3.8
+wait .6
+shot p_jar_side
+nocam
+mark roll_cork
+down W
+wait .55
+up W
+wait .3
+probe jar_open
+probe cork_hit
+cam -14.2 1.6 -16.3 30 -14 50 2.4
+wait .3
+shot p_cork_nudge
+nocam
+mark open
+tele -1640 300 -1745
+view 0 -18 520
+wait 2
+down RightMouseButton
+wait .25
+aim .3
+wait .3
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+expect jar_open 1 3
+wait .7
+cam -15.8 1.0 -16.0 22 -12 55 4
+shot p_burst
+wait .7
+shot p_stream
+nocam
+tele -1700 250 -1745
+view 0 -14 600
+wait 9
+probe ff_out
+probe ff_dist
+shot p_follow
+cam -20 2.5 -16.4 0 -6 55 3
+wait .4
+shot p_follow_close
+nocam
+mark clench
+tap R .3
+wait .45
+shot p_clench
+wait 1
+mark swirl
+tap SpaceBar .3
+wait .3
+shot p_swirl
+wait 2
+mark puddle
+down Q
+wait 4
+view 0 -42 420
+wait .5
+probe ff_dist
+shot p_puddle
+view 0 -14 600
+up Q
+wait 1
+mark glowsync
+essence 3 20
+wait 3
+shot p_sync
+essence 0
+mark leave
+tele -1800 300 80
+wait 4
+probe ff_dist
+probe ff_company
+tele -1700 250 -1745
+wait 4
+probe ff_dist
+mark settle
+wait 90
+probe ff_settled
+probe ff_company
+shot p_settled
+wait 1
+ff_visit
+wait .3
+probe ff_settled
+shot p_visit
+wait 2.5
+probe ff_company
+probe ff_settled
+shot p_rise
+probe ff_ms
+probe ff_ms_worst
+quit

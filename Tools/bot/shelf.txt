@@ -1,0 +1,27 @@
+wait 3
+complete 0
+wait 12
+cam 27 5 20 0 -22 66 38
+wait 1
+shot front
+cam 41 3 12 0 -38 70 13
+wait .6
+shot above0
+cam 50 32 14 -62 -10 66 26
+wait .6
+shot side
+nocam
+tele 4850 -150 60
+wait 1
+ltwalk 50 -1250 5
+wait 1
+probe y
+wait 1
+probe y
+wait 1
+probe y
+wait 2
+probe x
+probe y
+shot stuck
+quit

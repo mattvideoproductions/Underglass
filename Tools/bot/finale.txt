@@ -1,0 +1,16 @@
+ui 1
+wait 3
+complete 0
+complete 1
+complete 2
+wait 34
+shot 0_goto
+tele -6200 300 -1500
+view 60 -10 600
+rec finale
+expect done3 1 20
+expect z 6000 7
+wait 10
+probe z
+stoprec
+quit

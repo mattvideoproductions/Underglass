@@ -1,0 +1,28 @@
+exec r.ScreenPercentage 100
+wait 3
+view 5 -8 330
+wait 1
+shot g1_def
+mat Scat 0.003
+wait .5
+shot g2_scat30
+mat Scat 0.0018
+wait .5
+shot g3_scat18
+tele 150 -620 80
+view 100 -8 330
+wait 2
+shot g4_place2
+view 200 -8 330
+wait 1
+shot g5_backlit
+essence 1
+wait .5
+shot g6_honey
+essence 2
+wait .8
+shot g7_frost
+essence 3
+wait .5
+shot g8_glow
+quit

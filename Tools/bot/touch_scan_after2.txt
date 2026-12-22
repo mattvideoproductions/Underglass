@@ -1,0 +1,3447 @@
+exec r.ScreenPercentage 30
+exec r.Lumen.DiffuseIndirect.Allow 0
+exec r.Lumen.Reflections.Allow 0
+exec r.Shadow.Virtual.Enable 0
+wait 2
+size 1
+wait 0
+essence 0 30
+touchgo SM_GlassPaneBroken 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_LowerShelf 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_IvyStrand 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_Matchbox 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_Trowel 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_PotMedium 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_PotShard_B 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_WateringCan 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_Cork 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_Pebble_C 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_SeedSunflower 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_HexNut 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_ShellSmall 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_MushroomSingle 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_FlowerPetal_B 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_CloverPatch 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_FernFiddlehead 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_FernMedium 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_Root 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_Valve 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_FloorTile 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_PipeElbow 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_SeedPodStalk 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_StrawberryUnripe 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_MO_Body 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_SoilPotLarge 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_Candle 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+essence 0 30
+touchgo SM_Feather_Small 40
+wait .2
+tap W .1
+wait .2
+tap W .1
+wait .2
+down W
+wait .2
+up W
+wait .2
+touchend slow
+size 1
+wait 1
+size 1
+wait 0
+essence 0 30
+touchgo SM_GlassPaneBroken 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_LowerShelf 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_IvyStrand 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_Matchbox 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_Trowel 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_PotMedium 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_PotShard_B 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_WateringCan 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_Cork 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_Pebble_C 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_SeedSunflower 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_HexNut 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_ShellSmall 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_MushroomSingle 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_FlowerPetal_B 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_CloverPatch 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_FernFiddlehead 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_FernMedium 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_Root 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_Valve 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_FloorTile 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_PipeElbow 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_SeedPodStalk 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_StrawberryUnripe 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_MO_Body 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_SoilPotLarge 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_Candle 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+essence 0 30
+touchgo SM_Feather_Small 260
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend fast
+size 1
+wait 1
+size 1
+wait 0
+essence 0 30
+touchgo SM_GlassPaneBroken 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_LowerShelf 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_IvyStrand 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_Matchbox 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_Trowel 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_PotMedium 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_PotShard_B 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_WateringCan 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_Cork 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_Pebble_C 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_SeedSunflower 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_HexNut 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_ShellSmall 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_MushroomSingle 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_FlowerPetal_B 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_CloverPatch 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_FernFiddlehead 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_FernMedium 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_Root 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_Valve 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_FloorTile 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_PipeElbow 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_SeedPodStalk 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_StrawberryUnripe 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_MO_Body 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_SoilPotLarge 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_Candle 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+essence 0 30
+touchgo SM_Feather_Small 110
+wait .2
+down W
+wait .12
+tap SpaceBar .12
+wait .55
+up W
+wait .2
+touchend jump
+size 1
+wait 1
+size 1
+wait 0
+essence 0 30
+touchgo SM_GlassPaneBroken 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_LowerShelf 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_IvyStrand 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_Matchbox 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_Trowel 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_PotMedium 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_PotShard_B 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_WateringCan 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_Cork 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_Pebble_C 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_SeedSunflower 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_HexNut 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_ShellSmall 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_MushroomSingle 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_FlowerPetal_B 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_CloverPatch 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_FernFiddlehead 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_FernMedium 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_Root 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_Valve 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_FloorTile 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_PipeElbow 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_SeedPodStalk 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_StrawberryUnripe 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_MO_Body 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_SoilPotLarge 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_Candle 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+essence 0 30
+touchgo SM_Feather_Small 300
+wait .2
+down RightMouseButton
+wait .2
+aim .2
+tap SpaceBar .05
+wait .1
+up RightMouseButton
+wait .8
+touchend launch
+size 1
+wait 1
+size 1
+wait 0
+essence 0 30
+touchgo SM_GlassPaneBroken 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_LowerShelf 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_IvyStrand 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_Matchbox 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_Trowel 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_PotMedium 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_PotShard_B 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_WateringCan 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_Cork 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_Pebble_C 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_SeedSunflower 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_HexNut 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_ShellSmall 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_MushroomSingle 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_FlowerPetal_B 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_CloverPatch 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_FernFiddlehead 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_FernMedium 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_Root 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_Valve 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_FloorTile 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_PipeElbow 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_SeedPodStalk 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_StrawberryUnripe 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_MO_Body 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_SoilPotLarge 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_Candle 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+essence 0 30
+touchgo SM_Feather_Small 8
+wait .2
+down W
+wait .1
+up W
+down R
+wait .35
+up R
+wait .15
+touchend clench
+size 1
+wait 1
+size 1
+wait 0
+essence 0 30
+touchgo SM_GlassPaneBroken 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_LowerShelf 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_IvyStrand 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_Matchbox 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_Trowel 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_PotMedium 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_PotShard_B 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_WateringCan 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_Cork 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_Pebble_C 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_SeedSunflower 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_HexNut 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_ShellSmall 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_MushroomSingle 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_FlowerPetal_B 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_CloverPatch 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_FernFiddlehead 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_FernMedium 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_Root 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_Valve 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_FloorTile 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_PipeElbow 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_SeedPodStalk 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_StrawberryUnripe 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_MO_Body 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_SoilPotLarge 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_Candle 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+essence 0 30
+touchgo SM_Feather_Small 60
+wait .2
+down E
+down W
+wait .5
+up W
+wait .15
+up E
+wait .1
+touchend catch
+size 1
+wait 1
+size 1
+wait 0
+essence 0 30
+touchgo SM_GlassPaneBroken 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_LowerShelf 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_IvyStrand 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_Matchbox 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_Trowel 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_PotMedium 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_PotShard_B 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_WateringCan 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_Cork 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_Pebble_C 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_SeedSunflower 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_HexNut 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_ShellSmall 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_MushroomSingle 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_FlowerPetal_B 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_CloverPatch 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_FernFiddlehead 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_FernMedium 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_Root 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_Valve 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_FloorTile 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_PipeElbow 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_SeedPodStalk 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_StrawberryUnripe 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_MO_Body 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_SoilPotLarge 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_Candle 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+essence 0 30
+touchgo SM_Feather_Small 30
+wait .2
+down Q
+down W
+wait .8
+up W
+up Q
+wait .2
+touchend puddle
+size 1
+wait 1
+size 1
+wait 0
+touchgo SM_GlassPaneBroken 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_LowerShelf 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_IvyStrand 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_Matchbox 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_Trowel 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_PotMedium 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_PotShard_B 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_WateringCan 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_Cork 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_Pebble_C 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_SeedSunflower 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_HexNut 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_ShellSmall 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_MushroomSingle 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_FlowerPetal_B 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_CloverPatch 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_FernFiddlehead 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_FernMedium 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_Root 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_Valve 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_FloorTile 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_PipeElbow 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_SeedPodStalk 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_StrawberryUnripe 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_MO_Body 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_SoilPotLarge 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_Candle 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+touchgo SM_Feather_Small 90
+essence 1 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend honey
+size 1
+wait 1
+size 1
+wait 0
+touchgo SM_GlassPaneBroken 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_LowerShelf 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_IvyStrand 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_Matchbox 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_Trowel 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_PotMedium 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_PotShard_B 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_WateringCan 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_Cork 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_Pebble_C 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_SeedSunflower 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_HexNut 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_ShellSmall 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_MushroomSingle 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_FlowerPetal_B 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_CloverPatch 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_FernFiddlehead 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_FernMedium 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_Root 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_Valve 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_FloorTile 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_PipeElbow 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_SeedPodStalk 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_StrawberryUnripe 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_MO_Body 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_SoilPotLarge 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_Candle 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+touchgo SM_Feather_Small 90
+essence 2 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend frost
+size 1
+wait 1
+size 1
+wait 0
+touchgo SM_GlassPaneBroken 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_LowerShelf 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_IvyStrand 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_Matchbox 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_Trowel 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_PotMedium 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_PotShard_B 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_WateringCan 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_Cork 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_Pebble_C 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_SeedSunflower 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_HexNut 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_ShellSmall 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_MushroomSingle 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_FlowerPetal_B 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_CloverPatch 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_FernFiddlehead 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_FernMedium 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_Root 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_Valve 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_FloorTile 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_PipeElbow 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_SeedPodStalk 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_StrawberryUnripe 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_MO_Body 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_SoilPotLarge 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_Candle 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+touchgo SM_Feather_Small 90
+essence 3 30
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend glow
+size 1
+wait 1
+size 0.6
+wait 1.5
+essence 0 30
+touchgo SM_GlassPaneBroken 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_LowerShelf 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_IvyStrand 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_Matchbox 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_Trowel 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_PotMedium 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_PotShard_B 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_WateringCan 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_Cork 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_Pebble_C 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_SeedSunflower 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_HexNut 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_ShellSmall 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_MushroomSingle 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_FlowerPetal_B 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_CloverPatch 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_FernFiddlehead 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_FernMedium 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_Root 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_Valve 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_FloorTile 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_PipeElbow 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_SeedPodStalk 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_StrawberryUnripe 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_MO_Body 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_SoilPotLarge 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_Candle 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+essence 0 30
+touchgo SM_Feather_Small 60
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size06
+size 1
+wait 1
+size 2
+wait 1.5
+essence 0 30
+touchgo SM_GlassPaneBroken 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_LowerShelf 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_IvyStrand 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_Matchbox 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_Trowel 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_PotMedium 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_PotShard_B 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_WateringCan 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_Cork 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_Pebble_C 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_SeedSunflower 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_HexNut 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_ShellSmall 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_MushroomSingle 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_FlowerPetal_B 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_CloverPatch 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_FernFiddlehead 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_FernMedium 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_Root 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_Valve 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_FloorTile 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_PipeElbow 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_SeedPodStalk 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_StrawberryUnripe 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_MO_Body 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_SoilPotLarge 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_Candle 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+essence 0 30
+touchgo SM_Feather_Small 120
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size2
+size 1
+wait 1
+size 4
+wait 1.5
+essence 0 30
+touchgo SM_GlassPaneBroken 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_LowerShelf 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_IvyStrand 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_Matchbox 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_Trowel 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_PotMedium 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_PotShard_B 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_WateringCan 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_Cork 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_Pebble_C 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_SeedSunflower 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_HexNut 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_ShellSmall 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_MushroomSingle 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_FlowerPetal_B 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_CloverPatch 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_FernFiddlehead 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_FernMedium 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_Root 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_Valve 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_FloorTile 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_PipeElbow 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_SeedPodStalk 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_StrawberryUnripe 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_MO_Body 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_SoilPotLarge 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_Candle 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+essence 0 30
+touchgo SM_Feather_Small 200
+wait .2
+down W
+wait .6
+up W
+wait .25
+touchend size4
+size 1
+wait 1
+probe touchms
+quit

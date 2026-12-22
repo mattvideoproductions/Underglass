@@ -1,0 +1,37 @@
+exec r.ScreenPercentage 40
+wait 3
+essence 2
+tele 6250 0 2700
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+wait .08
+touching
+quit

@@ -1,0 +1,20 @@
+ui 1
+wait 5
+rec pokes
+wait 1.5
+tap LeftMouseButton .05
+wait .7
+tap LeftMouseButton .05
+wait .5
+tap LeftMouseButton .05
+wait .25
+shot a_poke
+wait 1
+size 0.75
+wait 2
+shot b_small
+size 2.4
+wait 3
+shot c_big
+stoprec
+quit

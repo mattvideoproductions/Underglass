@@ -1,0 +1,37 @@
+# the last walk and the ending, filmed (goals 1 to 3 marked done by the script)
+ui 1
+exec r.ScreenPercentage 55
+wait 3
+complete 0
+complete 1
+wait 3
+tele -4313 1187 -2700
+complete 2
+wait 17
+rec ending
+ltwalk -9600 -2600 6
+expect ltthere 0 6.5
+view 180 -8 620
+down W
+wait 5
+wait 3
+up W
+expect done3 1 20
+wait 9
+shot a_roof
+wait 2.5
+shot b_roof2
+wait 4.6
+shot c_splash
+wait 5
+shot f_door
+wait 11
+shot g_boat
+down D
+wait 2
+up D
+shot h_wade
+wait 5
+shot i_title
+stoprec
+quit

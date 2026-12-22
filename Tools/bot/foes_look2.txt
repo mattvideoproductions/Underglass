@@ -1,0 +1,19 @@
+exec r.ScreenPercentage 100
+wait 3
+tele -2700 100 70
+cam -15 0 25 0 -89 70 25
+wait 2
+shot top_a
+cam 12 0 25 0 -89 70 25
+wait .6
+shot top_b
+cam 62 -2 25 0 -89 60 20
+wait .6
+shot top_t
+cam -10 -8 -23 0 -89 70 4
+wait .6
+shot floor_top
+tele -1300 -800 -2700
+wait 2
+probe z
+quit

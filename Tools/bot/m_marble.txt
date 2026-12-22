@@ -1,0 +1,28 @@
+# what a marble inside costs, near and far, at his resolution
+ui 0
+exec r.VSync 0
+exec t.MaxFPS 0
+exec r.ScreenPercentage 83
+wait 2
+tele -900 -150 70
+view 90 -14 420
+wait 1
+perf
+wait 2
+perfend empty
+down E W
+wait 1.4
+up W
+wait .3
+up E
+expect held 1
+perf
+wait 3
+perfend held
+view 90 -14 260
+wait 1
+perf
+wait 3
+perfend close
+shot close
+quit

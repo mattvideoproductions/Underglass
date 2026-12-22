@@ -1,0 +1,23 @@
+exec r.ScreenPercentage 70
+wait 3
+expect canwater .9 5
+size .8
+wait 1
+tele 2110 550 1150
+view 0 -45 700
+wait 1.5
+shot in1
+rec can
+wait 9
+probe size
+expect size 1.05 6
+shot in2
+view 0 -30 700
+down W SpaceBar
+wait 3
+up W SpaceBar
+wait 2
+probe low
+shot out
+stoprec
+quit

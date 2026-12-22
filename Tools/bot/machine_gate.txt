@@ -1,0 +1,270 @@
+wait 3
+mc_cam 0
+probe mc_ms
+probe mc_vmax
+mc_reset
+wait 3
+# complete run 1
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+view 90 -20 620
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+expect mc_stage 8 30
+probe mc_t
+probe mc_vmax
+probe mc_ms
+mc_reset
+wait 3
+# complete run 2
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+view 90 -20 620
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+expect mc_stage 8 30
+probe mc_t
+probe mc_vmax
+probe mc_ms
+mc_reset
+wait 3
+# complete run 3
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+view 90 -20 620
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+expect mc_stage 8 30
+probe mc_t
+probe mc_vmax
+probe mc_ms
+mc_reset
+wait 3
+# complete run 4
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+view 90 -20 620
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+expect mc_stage 8 30
+probe mc_t
+probe mc_vmax
+probe mc_ms
+mc_reset
+wait 3
+# complete run 5
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+view 90 -20 620
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+expect mc_stage 8 30
+probe mc_t
+probe mc_vmax
+probe mc_ms
+mc_reset
+wait 3
+# open gutter gap: must stop at link 2
+tele -1480 2345 -340
+view 90 -20 620
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+wait 20
+probe mc_stage
+mc_reset
+wait 3
+# open domino gap: must stop at link 6 with 4 down
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+wait 20
+probe mc_stage
+probe mc_dom
+mc_reset
+wait 3
+# domino gap, second way: no spares, shove the domino past the gap yourself
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+wait 12.5
+tele -1330 2500 -340
+view 90 -20 620
+wait .5
+goto -1270 2660 -350 2
+goto -1150 2660 -350 2
+expect mc_stage 8 15
+probe mc_stage
+probe mc_dom
+mc_reset
+wait 3
+# gutter gap, second way: push the marble, run to the hole and lie in it as a puddle
+tele -1480 2345 -340
+view 90 -20 620
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+goto -1000 3050 -350 4
+goto -1556 3300 -350 3
+down q
+wait 6
+probe mc_stage
+up q
+tele 900 2500 -340
+mc_reset
+wait 3
+# size 0.6: can it still start the chain
+size 0.6
+wait 2
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+wait 6
+probe mc_stage
+size 1
+wait 2
+mc_reset
+wait 3
+# size 2: can it still start the chain
+size 2
+wait 2
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+wait 6
+probe mc_stage
+size 1
+wait 2
+mc_reset
+wait 3
+# size 4: can it still start the chain
+size 4
+wait 2
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+wait 6
+probe mc_stage
+size 1
+wait 2
+mc_reset
+wait 3
+# the bell pull puts it all back
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+wait 5
+probe mc_stage
+tele 520 2830 -330
+wait 1
+down e
+wait 2
+up e
+probe mc_stage
+quit

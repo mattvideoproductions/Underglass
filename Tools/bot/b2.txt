@@ -1,0 +1,10 @@
+exec r.ScreenPercentage 40
+wait 3
+tele -4100 -350 -2720
+expect beetle 1 8
+wait 4
+tele -4330 1150 -2720
+wait 16
+probe beetlex
+probe beetley
+quit

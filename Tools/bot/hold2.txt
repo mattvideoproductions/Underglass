@@ -1,0 +1,26 @@
+# take loose things in, look at them inside, fire them
+wait 2
+tele -900 -150 70
+view 90 -14 420
+wait 1
+down E W
+wait 1.2
+up W
+wait .3
+goto -780 -120 0 2
+goto -940 -260 0 2
+up E
+expect held 1 2
+view 60 -12 330
+wait 1
+shot a_held
+view 0 -10 420
+down RightMouseButton
+aim .7
+wait 1
+shot b_aim
+tap LeftMouseButton
+expect fired 1 2
+up RightMouseButton
+wait 1
+quit

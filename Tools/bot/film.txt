@@ -1,0 +1,106 @@
+# video update 3: real keys inside each scene, tele only between scenes
+ui 0
+exec r.ScreenPercentage 85
+wait 3
+view 5 -14 560
+tele -2750 100 760
+view 20 -14 600
+rec film
+wait 3
+ltwalk -6300 -2660 5
+expect ltthere 0 6
+down W
+wait .8
+tap SpaceBar .1
+wait 1.4
+up W
+stoprec
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+rec chain
+wait .8
+goto 220 3300 -80 3
+tele 900 2500 -340
+mc_cam 1
+wait 16
+stoprec
+mc_cam 0
+probe mc_stage
+ltreset
+tele 5150 4600 -2740
+view 0 -18 640
+wait 1.5
+rec light1
+wait 1
+ltwalk 720 2100 8
+expect ltthere 0 9
+wait 3.5
+stoprec
+ltreset
+tele 7360 4480 -2740
+view 120 -20 640
+wait 1.5
+ltwalk 2310 2075 8
+expect ltthere 0 9
+cam 80 52 -20 -135 -26 80 10
+wait .3
+rec light2
+ltwalk 2238 2093 4
+expect ltthere 0 5
+ltwalk 2163 2136 4
+expect ltthere 0 5
+ltwalk 2118 2190 4
+expect ltthere 0 5
+ltwalk 1900 2150 4
+expect ltthere 0 5
+wait 4
+stoprec
+nocam
+tele 1800 -1750 -2650
+view -90 -10 620
+wait 1.5
+rec village
+wait 1
+down W
+wait 2.2
+up W
+wait 1
+look 50 0 1.5
+wait 2.2
+look -90 0 2
+wait 2.4
+cam 19 -14 -14 270 -24 62 22
+wait 3.5
+nocam
+stoprec
+tele 5000 -900 800
+view 330 -8 600
+wait 1.5
+rec tree
+wait 1
+down W
+wait 2
+up W
+wait 2
+stoprec
+tele -4100 -350 -2720
+view 90 -10 760
+wait 1.5
+rec ants
+wait 5
+stoprec
+quit

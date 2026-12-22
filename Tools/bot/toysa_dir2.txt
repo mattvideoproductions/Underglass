@@ -1,0 +1,25 @@
+exec r.ScreenPercentage 60
+wait 4
+tele -1615 411 -1745
+view -18 -18 520
+wait 2
+touching
+shot d_before
+down RightMouseButton
+wait .25
+aim .3
+wait .3
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+expect jar_open 1 3
+probe cork_hit
+wait 1
+shot d_open
+wait 7
+expect ff_near 1 3
+probe ff_dist
+probe ff_out
+probe ff_ms
+shot d_after
+quit

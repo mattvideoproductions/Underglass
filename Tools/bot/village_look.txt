@@ -1,0 +1,62 @@
+# Thimble Row from all sides, then a probe of its numbers
+wait 2
+tele 1500 -3140 -2690
+view -90 -20 620
+wait 4
+cam 19 -14 -18.5 -90 -20 52 20
+wait 2
+shot a_front
+cam -1 -29 -19.5 -12 -22 52 18
+wait 1
+shot b_west
+cam 41 -27 -19.5 196 -21 52 18
+wait 1
+shot c_east
+cam 45 -20 -15 214 -28 50 30
+wait 1
+shot d_terrace
+cam 7.4 -31.9 -25.9 3 -5 72 9
+wait 1
+shot e_lane
+cam 22.4 -29.6 -25.1 -92 -16 48 5
+wait 1
+shot f_market
+cam 9.5 -30.6 -24.8 -84 -12 55 5
+wait 1
+shot g_work
+cam 30.5 -29.8 -24.5 -103 -14 55 6
+wait 1
+shot h_play
+cam 19 -20 -11 -90 -50 58 22
+wait 1
+shot i_top
+village_spy 0 190 80
+wait .3
+shot k_tuppence
+village_spy 1 190 60
+wait .3
+shot l_plate
+village_spy 2 190 120
+wait .3
+shot m_warden
+village_spy 4 230 40
+wait .3
+shot n_ravel
+village_spy 6 190 70
+wait .3
+shot o_tack
+village_spy 3 190 70
+wait .3
+shot p_pip
+nocam
+view -90 -16 640
+wait 2
+shot j_jelly
+village_who
+probe village_folk
+probe village_ms
+probe village_msworst
+probe village_float
+probe village_still
+probe village_cogs
+quit

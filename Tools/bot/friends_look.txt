@@ -1,0 +1,51 @@
+exec r.ScreenPercentage 100
+wait 3
+view -10 -12 560
+wait 2.5
+shot start
+beeready -2000 -260 140
+tele -2230 -260 50
+wait 4.5
+follow 1 0 8 230 30
+wait .25
+shot h_front
+follow 1 90 8 230 30
+wait .25
+shot h_side
+follow 1 180 8 230 30
+wait .25
+shot h_back
+follow 1 -55 8 230 30
+wait .25
+shot h_q
+tele -700 -450 50
+antsreset 0
+wait 2
+follow 2 80 36 520 34
+wait .6
+shot tug
+follow 10 70 26 170 30
+wait .4
+shot nib
+follow 11 110 26 170 30
+wait .4
+shot dot
+antsreset 1
+wait 6
+follow 2 85 45 800 40
+wait .6
+shot crew
+follow 12 65 28 160 30
+wait .4
+shot big
+follow 13 65 28 160 30
+wait .4
+shot small
+follow 14 65 28 160 30
+wait .4
+shot dusty
+follow 15 65 28 160 30
+wait .4
+shot dew
+follow 0
+quit

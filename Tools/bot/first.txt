@@ -1,0 +1,85 @@
+# the first goal the way a person does it: keys and mouse only, no tele, no size
+wait 3
+rec first
+ltwalk -7060 -2460 5
+expect ltthere 0 5.5
+ltwalk -6920 -2540 5
+expect ltthere 0 5.5
+ltwalk -6780 -2660 5
+expect ltthere 0 5.5
+ltwalk -6640 -2640 5
+expect ltthere 0 5.5
+ltwalk -6500 -2460 5
+expect ltthere 0 5.5
+ltwalk -5950 -2750 5
+expect ltthere 0 5.5
+ltwalk -5600 -2400 5
+expect ltthere 0 5.5
+ltwalk -5100 -2980 5
+expect ltthere 0 5.5
+ltwalk -4100 -3150 5
+expect ltthere 0 5.5
+ltwalk -4800 -3350 5
+expect ltthere 0 5.5
+ltwalk -5500 -3150 5
+expect ltthere 0 5.5
+ltwalk -5900 -2900 5
+expect ltthere 0 5.5
+ltwalk -6500 -3200 5
+expect ltthere 0 5.5
+ltwalk -7000 -2850 5
+expect ltthere 0 5.5
+ltwalk -6900 -2350 5
+expect ltthere 0 5.5
+ltwalk -6000 -2400 5
+expect ltthere 0 5.5
+ltwalk -5700 -2400 5
+expect ltthere 0 5.5
+ltwalk -5100 -2700 5
+expect ltthere 0 5.5
+ltwalk -4200 -3150 5
+expect ltthere 0 5.5
+ltwalk -3650 -3050 5
+expect ltthere 0 5.5
+ltwalk -3300 -3300 5
+expect ltthere 0 5.5
+ltwalk -2850 -2750 5
+expect ltthere 0 5.5
+ltwalk -3700 -2800 5
+expect ltthere 0 5.5
+probe size
+ltwalk -2500 -3250 6
+expect ltthere 0 6.5
+ltwalk -2100 -3100 4
+expect ltthere 0 4.5
+view 90 0 560
+down W
+wait 1.5
+probe z
+wait 1.2
+shot c_climb
+probe z
+wait 1
+up W
+wait .5
+probe z
+shot d_top
+ltwalk -1900 -2200 5
+expect ltthere 0 5.5
+ltwalk -1900 -2050 4
+expect ltthere 0 4.5
+probe z
+view 180 6 620
+wait 1
+down RightMouseButton
+wait .3
+aim 1
+wait .4
+shot e_can
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+expect done0 1 12
+wait 3
+stoprec
+quit

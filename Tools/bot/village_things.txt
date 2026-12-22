@@ -1,0 +1,95 @@
+# The things a curious player tries, one after another, by keys
+wait 2
+size 1
+tele 2000 -3150 -2690
+view 0 -18 620
+wait 3
+# a gentle nudge
+mark nudge
+village_aim 120
+wait .2
+down W
+wait .12
+up W
+expect village_nudges 1 3
+# a ram, and a look at whoever is on their back
+wait 6
+village_aim 260
+wait .1
+down W
+wait .7
+up W
+expect village_knocks 1 5
+wait 1.6
+village_spy down 210 80
+wait .2
+shot t_back
+wait 1.4
+shot t_help
+nocam
+# jam the cog train with yourself, then let it go
+mark jam
+tele 1500 -3150 -2710
+wait 1
+village_face 1060 -3300 50
+down W
+expect village_jams 1 5
+up W
+wait .8
+shot t_jam
+# pay the middle stall with the marble it wants
+mark trade
+tele 2545 -3178 -2710
+wait 1
+village_face 2255 -3368 40
+down W
+expect village_trades 1 4
+up W
+village_face
+wait 2
+shot t_trade
+# go home and sleep
+mark home
+tele 900 -3060 -2700
+wait 1
+village_face 900 -2830 70
+down W
+expect village_arrived 1 5
+up W
+village_face
+expect village_sleeps 1 9
+shot t_home
+# push the parcel up the lane to the post box
+mark parcel
+tele 3280 -3145 -2700
+wait 1
+village_face 2000 -3150 150
+down W
+expect village_arrived 1 8
+village_face 640 -3030 90
+expect village_post 1 8
+up W
+village_face
+wait 1
+shot t_post
+# the brush gate
+mark brush
+tele 1900 -3050 -2700
+wait 1
+view 90 -14 620
+down W
+wait .55
+up W
+wait .4
+shot t_brush
+# come back after being away
+mark away
+tele -2000 -1000 -2700
+wait 4
+tele 2000 -3150 -2690
+wait 4
+probe village_tidied
+probe village_trades
+probe village_post
+village_who
+quit

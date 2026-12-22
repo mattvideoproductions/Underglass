@@ -1,0 +1,200 @@
+exec r.ScreenPercentage 50
+wait 3
+mark size0.6
+size 0.6
+tele -2500 0 136
+wait 3
+view 65 -10 890
+tree_stand 0 .85 80
+tree_mark
+wait 5
+tree_dump
+shot size0.6
+probe tree_maxdef
+probe tree_broken
+tree_here
+tree_face 3650 3000 -10
+down W
+wait 1
+tap SpaceBar .2
+wait 1.5
+up W
+probe tree_moved
+tele 3000 2500 -2710
+wait 2
+tree_here
+view 180 -10 900
+down W
+tap SpaceBar .2
+wait 1.6
+up W
+probe tree_moved
+tele 3450 3560 -2710
+wait 2
+tree_here
+view 200 -10 900
+down W
+wait 1.2
+tap SpaceBar .2
+wait 1.2
+up W
+probe tree_moved
+tele 3150 1450 40
+wait 2
+tree_here
+view -90 -10 900
+down W
+wait 1.2
+up W
+probe tree_moved
+mark size1
+size 1
+tele -2500 0 160
+wait 3
+view 65 -10 950
+tree_stand 0 .85 80
+tree_mark
+wait 5
+tree_dump
+shot size1
+probe tree_maxdef
+probe tree_broken
+tree_here
+tree_face 3650 3000 -10
+down W
+wait 1
+tap SpaceBar .2
+wait 1.5
+up W
+probe tree_moved
+tele 3000 2500 -2690
+wait 2
+tree_here
+view 180 -10 900
+down W
+tap SpaceBar .2
+wait 1.6
+up W
+probe tree_moved
+tele 3450 3560 -2690
+wait 2
+tree_here
+view 200 -10 900
+down W
+wait 1.2
+tap SpaceBar .2
+wait 1.2
+up W
+probe tree_moved
+tele 3150 1450 60
+wait 2
+tree_here
+view -90 -10 900
+down W
+wait 1.2
+up W
+probe tree_moved
+mark size2
+size 2
+tele -2500 0 220
+wait 3
+view 65 -10 1100
+tree_stand 0 .85 80
+tree_mark
+wait 5
+tree_dump
+shot size2
+probe tree_maxdef
+probe tree_broken
+tree_here
+tree_face 3650 3000 -10
+down W
+wait 1
+tap SpaceBar .2
+wait 1.5
+up W
+probe tree_moved
+tele 3000 2500 -2640
+wait 2
+tree_here
+view 180 -10 900
+down W
+tap SpaceBar .2
+wait 1.6
+up W
+probe tree_moved
+tele 3450 3560 -2640
+wait 2
+tree_here
+view 200 -10 900
+down W
+wait 1.2
+tap SpaceBar .2
+wait 1.2
+up W
+probe tree_moved
+tele 3150 1450 110
+wait 2
+tree_here
+view -90 -10 900
+down W
+wait 1.2
+up W
+probe tree_moved
+mark size4
+size 4
+tele -2500 0 340
+wait 3
+view 65 -10 1400
+tree_stand 0 .85 80
+tree_mark
+wait 5
+tree_dump
+shot size4
+probe tree_maxdef
+probe tree_broken
+tree_here
+tree_face 3650 3000 -10
+down W
+wait 1
+tap SpaceBar .2
+wait 1.5
+up W
+probe tree_moved
+tele 3000 2500 -2540
+wait 2
+tree_here
+view 180 -10 900
+down W
+tap SpaceBar .2
+wait 1.6
+up W
+probe tree_moved
+tele 3450 3560 -2540
+wait 2
+tree_here
+view 200 -10 900
+down W
+wait 1.2
+tap SpaceBar .2
+wait 1.2
+up W
+probe tree_moved
+tele 3150 1450 210
+wait 2
+tree_here
+view -90 -10 900
+down W
+wait 1.2
+up W
+probe tree_moved
+mark cracked
+view 65 -15 1400
+tele -2500 0 400
+wait 8
+probe tree_broken
+probe tree_speed
+expect tree_still 1 3
+shot cracked_after
+size 1
+quit

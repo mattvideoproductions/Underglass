@@ -1,0 +1,627 @@
+# Gate: every claimed act is caused by keys. tele / beespent / beeready / antsreset / size only set the scene.
+exec r.ScreenPercentage 50
+wait 3
+# ---- bee revived by giving up dew (clench beside her)
+mark dew
+beespent -2000 -260 30
+tele -2150 -260 55
+view 0 -14 520
+wait 1.5
+probe friend
+wait .5
+down R
+wait 1.2
+up R
+expect friend 1 12
+probe size
+wait 2
+# ---- bee revived with honey picked up off the bench
+mark honey
+tele -980 -1240 60
+view 180 -14 520
+wait .5
+down W
+wait .5
+up W
+wait .5
+probe essence
+beespent -2000 -260 30
+tele -2145 -260 55
+view 0 -14 520
+wait 1
+expect friend 1 14
+essence 0 0
+wait 2
+# ---- five flights. catch her legs with E, steer with W, try 3 by jumping up into her
+mark carry1
+beeready -2200 -700 160
+tele -2200 -700 60
+view 4 -12 620
+wait .8
+down E
+expect carry 1 3
+up E
+down W
+wait 12.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+mark carry2
+beeready -2500 100 160
+tele -2500 100 60
+view -8 -12 620
+wait .8
+down E
+expect carry 1 3
+up E
+down W
+wait 12.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+mark carry3
+tele -1500 -800 60
+view 10 -12 620
+wait .6
+beeready -1500 -800 190
+wait .05
+tap SpaceBar .25
+expect carry 1 3
+down W
+wait 12.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+mark carry4
+beeready 1800 -300 160
+tele 1800 -300 60
+view 178 -12 620
+wait .8
+down E
+expect carry 1 3
+up E
+down W
+wait 12.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+mark carry5
+beeready -600 -900 160
+tele -600 -900 60
+view 70 -12 620
+wait .8
+down E
+expect carry 1 3
+up E
+down W
+wait 4
+look 60 0 1
+wait 8.6
+up W
+wait 2
+probe carryrise
+probe carrydist
+probe carrygood
+expect carrygood 4 1
+probe beeclip
+# ---- too big: she refuses the lift and rides on top
+mark big
+size 1.6
+beeready -2000 -500 170
+tele -2200 -500 90
+view 0 -14 620
+wait 1
+down E
+expect ontop 1 8
+up E
+probe carry
+down W
+wait 1.5
+up W
+wait 1
+probe ontop
+size 1
+wait 3
+probe ontop
+# ---- ants: shove the twig off their path (trust up), then charge them (trust down)
+mark twig
+beeready -2600 900 200
+antsreset 0
+tele -420 -730 60
+view 0 -18 560
+wait 2
+probe antblocked
+probe anttrust
+probe twigmoved
+down W
+wait 1.0
+up W
+wait 1
+probe twigmoved
+expect anttrust 1 4
+wait 7
+mark kick
+probe anttrust
+tele -1180 -740 55
+view 0 -18 560
+wait 1
+antsreset 1
+wait .5
+down W
+wait 1.3
+up W
+wait 1
+probe antbowled
+probe anttrust
+# ---- crumb earns trust
+mark crumb
+antsreset 1
+tele -380 -540 55
+view 180 -18 560
+wait 2
+down W
+wait 1.0
+up W
+wait 1.5
+probe crumbnear
+expect anthauls 1 30
+probe anttrust
+follow 0
+size 1
+essence 0 0
+exec r.ScreenPercentage 75
+mark b_nudge
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+down W
+wait .28
+up W
+wait 0.4
+shot b_nudge
+probe beelast
+probe beestate
+mark b_ram
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+down S
+wait .3
+up S
+wait 1
+down W
+wait .9
+up W
+wait 0.25
+shot b_ram
+probe beelast
+probe beestate
+wait 1.2
+shot b_back
+probe beelast
+probe beestate
+wait 3
+shot b_right
+probe beelast
+probe beestate
+mark b_land
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+tele -2050 -620 330
+wait 0.8
+shot b_land
+probe beelast
+probe beestate
+wait 1
+shot b_land2
+probe beelast
+probe beestate
+mark b_frost
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+essence frost 20
+down W
+wait .32
+up W
+wait 0.8
+shot b_frost
+probe beelast
+probe beestate
+mark b_goo
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+essence honey 20
+down W
+wait .32
+up W
+wait 1.0
+shot b_goo
+probe beelast
+probe beestate
+mark b_big
+follow 0
+beespent -2000 -260 30
+tele -2500 -260 120
+size 2.2
+view 0 -18 700
+wait 2
+down W
+wait .25
+up W
+wait 1
+follow 1 120 18 520 36
+wait 1
+shot b_rear
+probe beelast
+probe beestate
+mark b_heavy
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+size 1.35
+wait 2
+beeready -2000 -500 170
+tele -2000 -500 60
+follow 1 70 10 500 36
+wait .5
+down E
+wait 0.9
+shot b_strain
+probe beelast
+probe beestate
+up E
+mark b_still
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+wait 13
+follow 1 60 30 430 36
+wait 0.5
+shot b_still
+probe beelast
+probe beestate
+mark b_hover
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+beeready -2000 -500 150
+tele -2150 -500 50
+follow 1 0 6 300 34
+wait 1.0
+shot b_hover
+probe beelast
+probe beestate
+mark a_nudge
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+tele -930 -740 50
+wait .4
+down W
+wait .3
+up W
+wait 0.7
+shot a_nudge
+probe antlast
+probe antbowled
+probe anttrust
+mark a_ram
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+tele -1180 -740 55
+wait .5
+down W
+wait .75
+wait 0.1
+shot a_ram
+probe antlast
+probe antbowled
+probe anttrust
+up W
+wait 1.4
+shot a_scatter
+probe antlast
+probe antbowled
+probe anttrust
+wait 1.6
+shot a_drum
+probe antlast
+probe antbowled
+probe anttrust
+mark a_land
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+tele -740 -740 320
+wait 0.75
+shot a_land
+probe antlast
+probe antbowled
+probe anttrust
+mark a_frost
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+essence frost 20
+tele -880 -740 50
+down W
+wait .25
+up W
+wait 1
+shot a_frost
+probe antlast
+probe antbowled
+probe anttrust
+mark a_goo
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+essence honey 20
+tele -880 -740 50
+down W
+wait .25
+up W
+wait 1
+shot a_goo
+probe antlast
+probe antbowled
+probe anttrust
+mark a_glow
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+essence glow 30
+tele -500 -740 55
+wait 4
+shot a_glow
+probe antlast
+probe antbowled
+probe anttrust
+mark a_big
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+size 3.2
+tele -600 -740 200
+view 0 -22 900
+wait 1
+follow 2 75 20 800 40
+wait 5
+shot a_climb
+probe antlast
+probe antbowled
+probe anttrust
+follow 0
+follow 0
+size 1
+essence 0 0
+exec r.ScreenPercentage 100
+beeready -2050 -620 90
+beejobset 1
+tele -2420 -620 60
+view 0 -16 520
+wait 4
+tele -2250 -620 50
+wait .5
+follow 1 75 20 430 36
+wait .5
+rec bee
+wait 1
+down W
+wait .3
+up W
+wait 2.2
+down S
+wait .9
+up S
+wait .7
+down W
+wait 1.1
+up W
+wait 5.5
+down E
+wait .8
+up E
+down W
+wait 4.5
+up W
+stoprec
+follow 0
+tele 1500 500 60
+wait 1
+antsreset 1
+tele -1500 -740 60
+view 0 -16 560
+wait 5
+tele -1000 -740 55
+follow 2 78 30 640 38
+wait .6
+rec ants
+wait 2.5
+down W
+wait .35
+up W
+wait 2.5
+down S
+wait 1.0
+up S
+wait .6
+down W
+wait 1.6
+up W
+wait 7
+stoprec
+follow 0
+follow 0
+size 1
+essence 0 0
+exec r.ScreenPercentage 50
+wait 2
+friendtrace 1
+# ---- the living bridge: holds size 1
+mark bridge
+size 1
+antsreset 1
+tele -520 -1120 60
+view -90 -20 620
+expect antbridge 2 12
+wait 1
+down W
+expect antsag 25 3
+up W
+wait 1
+probe y
+probe z
+probe antsag
+probe antbridge
+down W
+wait .9
+up W
+wait 1
+probe y
+probe z
+# ---- and lets go at 1.5
+mark collapse
+size 1.5
+antsreset 1
+tele -520 -1180 90
+view -90 -20 620
+wait 2.5
+expect antbridge 1 4
+wait 5
+down W
+expect antbridge 3 4
+up W
+probe y
+probe z
+wait 3
+probe y
+probe z
+friendtrace 0
+# ---- cost
+mark cost
+size 1
+beeready -500 -500 170
+tele -520 -900 60
+wait 3
+perf
+wait 8
+perfend
+probe beems
+probe antms
+quit

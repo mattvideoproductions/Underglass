@@ -1,0 +1,93 @@
+exec r.ScreenPercentage 50
+wait 4
+mark shelf
+ltreset
+size 1
+tele 4920 5140 -2740
+view 0 -20 640
+wait 1.5
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 305 2690 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 545 2695 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 785 2695 1.6
+wait 2.2
+probe ltz
+ltlog
+mark shelf
+ltreset
+size 1
+tele 4920 5140 -2740
+view 0 -20 640
+wait 1.5
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 305 2690 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 545 2695 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 785 2695 1.6
+wait 2.2
+probe ltz
+ltlog
+mark shelf
+ltreset
+size 1
+tele 4920 5140 -2740
+view 0 -20 640
+wait 1.5
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 305 2690 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 545 2695 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 785 2695 1.6
+wait 2.2
+probe ltz
+ltlog
+quit

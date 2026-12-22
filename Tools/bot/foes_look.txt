@@ -1,0 +1,39 @@
+exec r.ScreenPercentage 100
+wait 3
+tele 900 120 70
+foes_spider 1350 120 40 180
+wait 2.5
+foes_hold 1
+cam 11.6 1.2 .75 0 -12 30 1.9
+wait 1.5
+shot s_front
+cam 13.5 3.7 1.0 270 -17 30 2.6
+wait .6
+shot s_left
+cam 12.2 .2 .7 38 -12 30 1.7
+wait .6
+shot s_34
+cam 13.5 1.2 4.0 0 -89 30 4.0
+wait .6
+shot s_top
+nocam
+foes_cent -1300 -720 -2700 0
+foes_cstate 1
+wait 3
+foes_hold 1
+probe cent_x
+probe cent_y
+probe cent_z
+cam -13.5 -4.8 -26.0 270 -35 50 3.5
+wait 1
+shot c_a
+cam -17 -7.2 -26.8 0 -15 45 3.5
+wait .6
+shot c_b
+cam -13.5 -10.5 -26.6 90 -22 45 3.5
+wait .6
+shot c_c
+cam -13.5 -7.2 -22.5 0 -89 55 5.5
+wait .6
+shot c_top
+quit

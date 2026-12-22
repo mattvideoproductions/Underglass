@@ -1,0 +1,18 @@
+exec r.ScreenPercentage 30
+wait 3
+touchoff
+leafclear
+tele -2550 -300 70
+view 0 -30 430
+size 2
+wait 3
+size 1
+wait 3
+tele -2550 -300 70
+wait 1
+probe z
+essence 2 30
+wait .5
+probe z
+probe size
+quit

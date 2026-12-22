@@ -1,0 +1,13 @@
+exec r.ScreenPercentage 50
+wait 3
+tele 5500 1000 700
+view -90 -25 900
+probe snailway
+wait 40
+probe snailway
+shot a
+wait 40
+expect snailway 1200 5
+probe snailturns
+probe bubbles
+quit

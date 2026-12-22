@@ -1,0 +1,38 @@
+wait 3
+mc_cam 0
+# gap 1: push the slipped gutter home
+tele -1556 2850 -340
+view 90 -20 620
+wait 1.5
+down W
+wait 1.0
+up W
+wait 1
+mc_log
+# shove the weight
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+down W
+wait 1.4
+up W
+tele 1100 2500 -340
+cam -9 14 7 90 -27 70 21
+wait 1.5
+mc_log
+shot a_flip
+wait 1.5
+mc_log
+shot b_roll
+wait 3
+mc_log
+shot c_cap
+wait 3
+mc_log
+shot d_run
+wait 5
+mc_log
+cam -12 20 4 90 -22 75 14
+wait .3
+shot e_end
+quit

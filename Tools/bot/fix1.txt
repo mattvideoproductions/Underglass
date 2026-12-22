@@ -1,0 +1,28 @@
+ui 1
+wait 4
+page 0
+wait 2
+shot a_title
+page 1
+wait .3
+down Tab
+wait 1
+shot b_goals
+up Tab
+essence 3
+wait 1.5
+shot c_glow
+tele -1700 -300 -1700
+view 180 6 560
+wait 2
+shot d_glowdark
+cam 51 -12 21 46 -14 60 8
+wait 2
+shot e_bell
+essence 2
+tele 6250 40 2900
+view 0 -25 700
+rec brk
+wait 7
+stoprec
+quit

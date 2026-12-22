@@ -1,0 +1,30 @@
+# his laggy ten seconds: floor by the glow mushrooms, centipede on the trail, beetle hunting
+exec r.VSync 0
+exec t.MaxFPS 0
+exec r.ScreenPercentage 83
+wait 3
+tele -900 -500 -2740
+view 90 -14 500
+wait 1
+foes_cent -900 -850 -2799 90
+foes_cstate 4
+perf
+down W
+wait 3
+view 200 -14 500
+wait 3
+perfend chase1
+exec stat dumpave -num=90 -ms=.35
+perf
+view 20 -14 500
+wait 3
+foes_cstate 8
+wait 3
+up W
+perfend chase2
+foes_cstate 11
+perf
+wait 4
+perfend chase3
+shot end
+quit

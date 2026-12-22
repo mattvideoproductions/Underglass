@@ -1,0 +1,21 @@
+# the frozen jelly must stay down: after rolling, after a reset and after a jump in size
+wait 2
+tele -900 -150 90
+wait 1
+down W
+wait 1.2
+up W
+essence 2
+wait 1
+expect low 700 1
+size 1.6
+wait 1.5
+expect low 700 1
+size .8
+wait 1
+tap BackSpace
+wait 1.5
+expect low 700 1
+essence 0
+size 1
+quit

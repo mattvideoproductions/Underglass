@@ -1,0 +1,32 @@
+exec r.VSync 0
+exec t.MaxFPS 0
+exec r.ScreenPercentage 60
+wait 4
+view 5 -10 500
+wait 1
+perf
+wait 4
+perfend bench_still
+probe awake
+down W
+perf
+wait 4
+perfend bench_roll
+up W
+tele 6000 600 700
+view 200 -10 500
+wait 2
+perf
+wait 3
+perfend terrace
+tele -4300 600 -2700
+view 200 -10 500
+wait 2
+perf
+wait 3
+perfend floor
+exec stat dumpave -root=stat_game -num=60 -ms=0.4
+wait 2
+wait 1
+wait 1
+quit

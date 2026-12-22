@@ -1,0 +1,336 @@
+exec r.ScreenPercentage 75
+wait 3
+mark b_nudge
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+down W
+wait .28
+up W
+wait 0.4
+shot b_nudge
+probe beelast
+probe beestate
+mark b_ram
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+down S
+wait .3
+up S
+wait 1
+down W
+wait .9
+up W
+wait 0.25
+shot b_ram
+probe beelast
+probe beestate
+wait 1.2
+shot b_back
+probe beelast
+probe beestate
+wait 3
+shot b_right
+probe beelast
+probe beestate
+mark b_land
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+tele -2050 -620 330
+wait 0.8
+shot b_land
+probe beelast
+probe beestate
+wait 1
+shot b_land2
+probe beelast
+probe beestate
+mark b_frost
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+essence frost 20
+down W
+wait .32
+up W
+wait 0.8
+shot b_frost
+probe beelast
+probe beestate
+mark b_goo
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+essence honey 20
+down W
+wait .32
+up W
+wait 1.0
+shot b_goo
+probe beelast
+probe beestate
+mark b_big
+follow 0
+beespent -2000 -260 30
+tele -2500 -260 120
+size 2.2
+view 0 -18 700
+wait 2
+down W
+wait .25
+up W
+wait 1
+follow 1 120 18 520 36
+wait 1
+shot b_rear
+probe beelast
+probe beestate
+mark b_heavy
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+size 1.35
+wait 2
+beeready -2000 -500 170
+tele -2000 -500 60
+follow 1 70 10 500 36
+wait .5
+down E
+wait 0.9
+shot b_strain
+probe beelast
+probe beestate
+up E
+mark b_still
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+wait 13
+follow 1 60 30 430 36
+wait 0.5
+shot b_still
+probe beelast
+probe beestate
+mark b_hover
+follow 0
+size 1
+essence 0 0
+tele -2700 -620 60
+beeready -2050 -620 90
+beejobset 1
+wait 4
+tele -2260 -620 55
+view 0 -18 520
+wait 1
+probe beestate
+follow 1 70 24 380 36
+beeready -2000 -500 150
+tele -2150 -500 50
+follow 1 0 6 300 34
+wait 1.0
+shot b_hover
+probe beelast
+probe beestate
+mark a_nudge
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+tele -930 -740 50
+wait .4
+down W
+wait .3
+up W
+wait 0.7
+shot a_nudge
+probe antlast
+probe antbowled
+probe anttrust
+mark a_ram
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+tele -1180 -740 55
+wait .5
+down W
+wait .75
+wait 0.1
+shot a_ram
+probe antlast
+probe antbowled
+probe anttrust
+up W
+wait 1.4
+shot a_scatter
+probe antlast
+probe antbowled
+probe anttrust
+wait 1.6
+shot a_drum
+probe antlast
+probe antbowled
+probe anttrust
+mark a_land
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+tele -740 -740 320
+wait 0.75
+shot a_land
+probe antlast
+probe antbowled
+probe anttrust
+mark a_frost
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+essence frost 20
+tele -880 -740 50
+down W
+wait .25
+up W
+wait 1
+shot a_frost
+probe antlast
+probe antbowled
+probe anttrust
+mark a_goo
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+essence honey 20
+tele -880 -740 50
+down W
+wait .25
+up W
+wait 1
+shot a_goo
+probe antlast
+probe antbowled
+probe anttrust
+mark a_glow
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+essence glow 30
+tele -500 -740 55
+wait 4
+shot a_glow
+probe antlast
+probe antbowled
+probe anttrust
+mark a_big
+follow 0
+size 1
+essence 0 0
+tele -1500 -740 60
+view 0 -18 560
+antsreset 1
+wait .6
+follow 2 75 34 470 38
+size 3.2
+tele -600 -740 200
+view 0 -22 900
+wait 1
+follow 2 75 20 800 40
+wait 5
+shot a_climb
+probe antlast
+probe antbowled
+probe anttrust
+follow 0
+quit

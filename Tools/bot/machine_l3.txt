@@ -1,0 +1,106 @@
+wait 3
+mc_cam 0
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+mc_log
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+cam -9 14 7 90 -27 70 21
+wait 9
+shot run1a
+wait 4
+shot run1b
+wait 6
+mc_log
+probe mc_stage
+probe mc_t
+probe mc_vmax
+cam -11 22 3 90 -25 60 9
+wait .3
+shot run1c
+nocam
+mc_reset
+wait 3
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+mc_log
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+cam -9 14 7 90 -27 70 21
+wait 9
+shot run2a
+wait 4
+shot run2b
+wait 6
+mc_log
+probe mc_stage
+probe mc_t
+probe mc_vmax
+cam -11 22 3 90 -25 60 9
+wait .3
+shot run2c
+nocam
+mc_reset
+wait 3
+tele -1556 2870 -340
+view 90 -20 620
+wait 1.2
+goto -1556 3165 -350 3
+wait .8
+tele -1480 2345 -340
+wait 1.2
+goto -1480 2492 -350 3
+wait .8
+tele -1365 2345 -340
+wait 1.2
+goto -1365 2492 -350 3
+wait .8
+mc_log
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+goto 220 3300 -80 3
+tele 900 2500 -340
+cam -9 14 7 90 -27 70 21
+wait 9
+shot run3a
+wait 4
+shot run3b
+wait 6
+mc_log
+probe mc_stage
+probe mc_t
+probe mc_vmax
+cam -11 22 3 90 -25 60 9
+wait .3
+shot run3c
+nocam
+quit

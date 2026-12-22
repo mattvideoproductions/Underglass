@@ -1,0 +1,59 @@
+UNDERGLASS   demo 0.3.1, 22 December 2026
+
+Double-click Underglass.exe. The first start takes a little longer.
+
+YOUR PC
+Windows 10 or 11 (64-bit) and a recent gaming graphics card with DirectX 12.
+So far it has only been tried on one strong desktop PC.
+If it runs slowly: Esc, Settings, then lower Quality or set Sharpness to Faster.
+
+You're Pip, a small jelly who wants to do an enormous cannonball into the fountain
+at the end of the glasshouse. It's empty, so you'll have to get the water going first.
+If the picture is too soft for you: Esc, Settings, Background blur and Motion blur.
+Pip's thoughts float up to the corner and stay there as bubbles. Hold TAB to open them.
+
+CONTROLS
+  W A S D or arrows      roll (push into a wall and keep pushing to climb it)
+  Mouse                  look
+  Mouse wheel            camera nearer or further
+  Space                  jump (hold to press on, let go to leap)
+  Hold right mouse       aim a launch; wheel sets power; let go of Space to fly
+  Q                      go flat, slip under things
+  Hold E                 grip, and take small loose things into your body
+  Left mouse             fire what you are carrying (hold right mouse to aim)
+  Hold R (sit still)     wring yourself smaller; also shakes you free, and shakes
+                         off the ice when you're frozen
+
+  TAB   goals             Esc  menu
+  Backspace  go back to the last place you sat still
+  F5    put everything back where it was, keep your progress
+  F8    save a picture and a note of this moment (in Underglass\Saved\Moments)
+
+THE WAY
+Start on the potting bench. After the watering can, a leaf bridge leads to the
+plant shelves. There, books lean from shelf to shelf, up to the mint above the
+glass bell.
+
+EIGHT KEEPSAKES
+A warm light sits over each one. Roll up close to find it.
+
+FIRST THINGS TO TRY
+  1. Drink dew drops. You grow, and the world changes size around you.
+  2. Hold E and roll into a marble. Aim. Fire it at something.
+  3. When you have grown a bit, roll into the front of the big crate and keep
+     pushing: you climb. Then aim at the watering can on top and launch at it.
+  4. Find the tired bee on the bench. Sit close and hold R to give her a drink.
+  5. Look over the edge of the bench. There is a suitcase down there with lights
+     in it.
+  6. Roll over dry leaves. Then do it again.
+  7. Take the plank off the back of the bench to the school desk. There is a
+     machine on it. Push the loose gutter home, push the two seed packets into
+     the row, then nudge the marble. The bell cord sets it all up again.
+  8. Down on the floor, behind the plant shelves, an old cold frame is painted
+     black. Get in and stand in the light.
+  9. The village in the suitcase has a shop. Look at the pictures over the
+     counters, bring them what they want, and see what turns up at your house.
+ 10. When the fountain is full again, every cannonball gets marks out of ten.
+     Higher, bigger and faster is better. The best one so far pays in dew.
+
+If spiders are not for you: Esc, Settings, Fluffy spiders.

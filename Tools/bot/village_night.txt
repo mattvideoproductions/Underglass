@@ -1,0 +1,26 @@
+# evening mood and size looks
+wait 2
+tele 1900 -3140 -2690
+view -90 -18 620
+village_dusk
+wait 6
+cam 19 -14 -18.5 -90 -20 52 20
+wait 2
+shot night_front
+cam 7.4 -31.9 -25.6 3 -5 72 9
+wait 1
+shot night_lane
+cam 24 -29.2 -24.6 -105 -16 56 6
+wait 1
+shot night_market
+nocam
+village_dusk 0
+size 2
+tele 2200 -3150 -2620
+view -90 -26 900
+wait 7
+shot grown2
+size 4
+wait 9
+shot grown4
+quit

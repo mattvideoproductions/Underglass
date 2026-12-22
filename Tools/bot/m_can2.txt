@@ -1,0 +1,27 @@
+# the crate and the shot at the can, as the whole run does it
+wait 2
+size 1.26
+tele -2100 -3100 -2740
+wait 3
+view 90 0 560
+down W
+wait 3.7
+up W
+wait .5
+probe z
+ltwalk -1900 -2200 5
+expect ltthere 1 5.5
+ltwalk -1900 -2050 4
+expect ltthere 1 4.5
+probe z
+view 180 6 620
+wait 1
+down RightMouseButton
+wait .3
+aim 1
+wait .4
+tap SpaceBar .05
+wait .4
+up RightMouseButton
+expect done0 1 12
+quit

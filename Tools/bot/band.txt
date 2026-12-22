@@ -1,0 +1,9 @@
+ui 0
+exec r.ScreenPercentage 100
+wait 2
+tele -2650 -150 60
+view 20 -14 420
+wait 2
+shot band
+wait .2
+quit

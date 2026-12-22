@@ -1,0 +1,41 @@
+# Unreal build and cache
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Packaged/
+
+# IDE
+.vs/
+*.sln
+*.slnx
+
+# Generated from scripts
+Content/Mesh/
+Content/Tex/
+Content/Audio/
+Art/Textures/**/*.png
+Art/Preview/
+SolverLab/out/
+__pycache__/
+*.pyc
+*.blend1
+
+# Private working notes: never publish
+NORTH_STAR.md
+.orchestration/
+briefs/
+Evidence/
+.ue-lock
+LICENSE_OPTIONS.md
+
+# Uncomment until the origin of the recorded slime effects is confirmed
+# Art/Export/audio/wave2_bank.bin
+
+# Release archives and secrets
+*.zip
+*.7z
+.env
+*.pem
+*.key

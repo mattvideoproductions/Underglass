@@ -1,0 +1,119 @@
+# the things a curious player tries that the gate does not already do; masks are bit fields of states seen
+exec r.ScreenPercentage 50
+wait 3
+foes_arm
+view 0 -14 700
+# 1 a gentle nudge (slow touch)
+mark nudge
+tele -5000 -3000 -2740
+wait .8
+foes_spider -4890 -3000 -2700 180
+wait .3
+down W
+wait .18
+up W
+wait 2.5
+probe spider_states
+probe spider_tumbles
+# 2 helping her up: ram, then a soft push while she lies on her back
+mark help
+tele -5150 -3000 -2740
+wait .8
+foes_spider -4600 -3000 -2700 180
+wait 1
+down W
+wait 1.0
+up W
+expect spider_state 8 3
+wait .5
+down W
+wait .2
+up W
+wait .4
+down W
+wait .2
+up W
+wait 4
+probe spider_states
+# 3 foxfire colours
+mark glow
+tele -5000 -3000 -2740
+wait .5
+essence 3 8
+foes_spider -4560 -3000 -2700 180
+wait 6
+probe spider_state
+probe spider_states
+essence 0 0
+# 4 hopping up and down in front of her back
+mark shadow
+tele -5000 -3000 -2740
+wait 1
+foes_spider -5500 -3000 -2700 0
+wait 1.6
+down SpaceBar
+wait .45
+up SpaceBar
+wait 1.1
+down SpaceBar
+wait .45
+up SpaceBar
+wait 1.1
+down SpaceBar
+wait .45
+up SpaceBar
+wait 2
+probe spider_shadows
+probe spider_states
+# 5 touching her while frozen
+mark frost
+tele -5000 -3000 -2740
+wait 6
+essence 2 8
+foes_spider -4890 -3000 -2700 180
+wait .3
+down W
+wait .18
+up W
+wait 1
+probe spider_states
+essence 0 0
+# 6 pouring water on her
+mark water
+tele -5000 -3000 -2740
+wait .5
+foes_spider -4500 -3000 -2700 180
+foes_water -4500 -3000 -2800 90
+wait 1.5
+probe spider_states
+# 7 and 8 the centipede: a touch on the nose, and a frozen touch
+mark c_nudge
+tele -5000 -1500 -2740
+wait .5
+foes_cent -4850 -1500 -2700 180
+foes_cstate 3
+wait 2
+goto -4600 -1500 -2760 .5
+wait 2
+probe cent_states
+mark c_frost
+tele -5300 -1500 -2740
+wait 3
+foes_cent -4850 -600 -2700 180
+foes_cstate 3
+wait 2
+essence 2 8
+foes_hold 1
+tele -4830 -800 -2740
+wait .6
+view 90 -14 700
+foes_hold 0
+down W
+wait .5
+up W
+wait 1
+probe cent_states
+probe cent_state
+essence 0 0
+view 0 -14 700
+quit

@@ -1,0 +1,21 @@
+exec r.ScreenPercentage 60
+wait 3
+tele -4100 -350 -2720
+view 90 -10 700
+expect beetle 1 10
+wait 6
+tele -3500 -1500 -2720
+rec wedge
+wedge -2847 -1192 -2790 200
+expect freed 1 12
+wait 5
+probe beetlex
+probe beetley
+tele -4330 1150 -2720
+wait 1
+bait
+expect rams 3 110
+expect done2 1 10
+wait 3
+stoprec
+quit

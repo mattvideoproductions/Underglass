@@ -1,0 +1,37 @@
+wait 3
+tele 1200 2600 -340
+wait 2
+mc_log
+cam -8 15 7 90 -24 62 18
+wait .5
+shot a_over
+cam -3 24.5 3 112 -20 45 9
+shot b_right
+cam -20 24.5 2 90 -20 55 10
+shot c_left
+cam -26 26 1.5 60 -15 55 10
+shot d_end
+nocam
+mc_cam 0
+tele 520 3300 -60
+view 180 -22 620
+wait 1.5
+shot e_start
+down W
+wait 1.4
+up W
+wait .2
+mc_log
+cam -3 24.5 2.5 112 -20 50 9
+wait .5
+mc_log
+shot f_after
+wait .7
+shot g_after
+mc_log
+wait 2
+shot h_after
+mc_log
+wait 6
+mc_log
+quit

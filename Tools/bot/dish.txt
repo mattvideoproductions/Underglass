@@ -1,0 +1,36 @@
+# the bird dish on the bench: wade, splash, push the corks
+ui 1
+wait 4
+tele -1950 -850 420
+view 200 -24 560
+rec dish
+wait 2.2
+probe z
+probe splashes
+probe waves
+expect splashes 1 1
+shot a_dish
+down W
+wait 1
+up W
+wait 1
+shot b_wade
+down S
+wait 1.2
+up S
+wait 1.5
+shot c_say
+cam -19.5 -8.5 4 60 -28 60 13
+wait 1
+shot d_wide
+nocam
+tele -1950 -850 420
+wait 3
+shot e_again
+down D
+wait 1.2
+up D
+wait 1
+shot f_side
+stoprec
+quit

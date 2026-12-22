@@ -1,0 +1,175 @@
+exec r.ScreenPercentage 50
+wait 4
+mark sling0
+ltreset
+size 1
+tele 6830 4700 -2740
+view -90 24 640
+wait 1.5
+down RightMouseButton
+wait .5
+tap SpaceBar
+wait .1
+up RightMouseButton
+wait 3
+expect ltz 600 1
+probe ltz
+ltlog
+ltwalk 2030 1200 4
+expect ltthere 0 5
+wait 1
+probe ltz
+ltlog
+mark sling1
+ltreset
+size 1
+tele 6830 4700 -2740
+view -90 24 640
+wait 1.5
+down RightMouseButton
+wait .5
+tap SpaceBar
+wait .1
+up RightMouseButton
+wait 3
+expect ltz 600 1
+probe ltz
+ltlog
+ltwalk 2030 1200 4
+expect ltthere 0 5
+wait 1
+probe ltz
+ltlog
+mark sling2
+ltreset
+size 1
+tele 6830 4700 -2740
+view -90 24 640
+wait 1.5
+down RightMouseButton
+wait .5
+tap SpaceBar
+wait .1
+up RightMouseButton
+wait 3
+expect ltz 600 1
+probe ltz
+ltlog
+ltwalk 2030 1200 4
+expect ltthere 0 5
+wait 1
+probe ltz
+ltlog
+mark cork
+ltreset
+size 2.4
+tele 5800 3200 -2740
+view 180 -20 640
+wait 1.5
+ltwalk 190 600 6
+expect ltthere 0 7
+wait .5
+tap SpaceBar
+wait 1
+expect cork 1 2
+expect jam 0 1
+ltwalk 600 290 4
+expect ltthere 0 5
+wait 2
+probe wax
+ltlog
+ltwalk 625 330 4
+expect ltthere 0 5
+wait 2
+probe wax
+ltlog
+ltwalk 590 260 4
+expect ltthere 0 5
+wait 2
+probe wax
+ltlog
+ltwalk 570 330 4
+expect ltthere 0 5
+wait 2
+probe wax
+ltlog
+expect wax 1 2
+shot wax2
+ltlog
+mark shelf
+ltreset
+size 1
+tele 4920 5140 -2740
+view 0 -20 640
+wait 1.5
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 305 2690 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 545 2695 1.6
+wait 2.2
+probe ltz
+ltlog
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 785 2695 1.6
+wait 2.2
+probe ltz
+ltlog
+ltwalk 1000 2700 3
+expect ltthere 0 4
+wait .6
+probe ltz
+ltlog
+ltwalk 1100 2700 3
+expect ltthere 0 4
+wait .6
+probe ltz
+ltlog
+ltwalk 1250 2700 3
+expect ltthere 0 4
+wait .6
+probe ltz
+ltlog
+cam 62 49 -22 90 -6 70 8
+wait .5
+shot bridge
+ltwalk 1480 2700 4
+expect ltthere 0 5
+probe ltz
+ltlog
+cam 63 50 -22 90 -4 60 4
+wait .5
+shot secret
+nocam
+mark spool
+ltreset
+size 1
+tele 6950 3500 -2740
+view -90 -20 640
+wait 1.5
+ltwalk 2150 680 4
+expect ltthere 0 5
+wait .4
+down SpaceBar
+wait .3
+up SpaceBar
+wait .1
+ltwalk 2150 450 1.4
+wait 2
+probe ltz
+ltlog
+cam 68 36 -21 130 -12 80 7
+wait .5
+shot spool_ride
+quit

@@ -1,0 +1,40 @@
+# deflection, settling, fling, stillness
+exec r.ScreenPercentage 60
+wait 3
+tree_dump
+view 70 -12 800
+tree_stand 0 .9 40
+tree_mark
+wait 1
+shot land
+wait 7
+tree_dump
+shot rest
+probe tree_def
+probe tree_maxdef
+probe tree_settle
+probe tree_ms
+# fling: stand until it hangs low, then hop off (the branch throws you)
+tree_stand 0 .9 40
+wait 6
+probe z
+probe tree_def
+tree_mark
+down SpaceBar
+wait .2
+up SpaceBar
+wait .5
+shot fling
+wait 1.0
+probe tree_zmax
+tree_dump
+# then nobody touches it
+tree_stand 0 .9 600
+wait 1.2
+tele -2500 0 100
+wait 10
+probe tree_speed
+expect tree_still 1 .2
+probe tree_finite
+tree_dump
+quit

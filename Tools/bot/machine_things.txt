@@ -1,0 +1,122 @@
+wait 3
+mc_cam 0
+# 1: shove the first domino
+mc_reset
+wait 3
+tele -2030 2660 -340
+view 0 -20 620
+wait 1
+goto -1850 2660 -350 2
+wait 4
+mc_log
+shot t1
+# 2: shove a middle domino
+mc_reset
+wait 3
+tele -1150 2500 -340
+view 90 -20 620
+wait 1
+goto -1150 2680 -350 2
+wait 4
+mc_log
+shot t2
+# 3: push the reel
+mc_reset
+wait 3
+tele -2320 2660 -340
+view 0 -20 620
+wait 1
+goto -2150 2660 -300 2
+wait 4
+mc_log
+shot t3
+# 4: push the lid of water
+mc_reset
+wait 3
+tele -840 2500 -340
+view 90 -20 620
+wait 1
+goto -840 2680 -350 2
+wait 3
+mc_log
+shot t4
+# 5: push the brass weight
+mc_reset
+wait 3
+tele 520 3450 -340
+view 90 -20 620
+wait 1
+goto 520 3700 -350 2
+wait 3
+mc_log
+shot t5
+# 6: jump into the cap bucket
+mc_reset
+wait 3
+tele -2680 3300 -430
+wait 3
+mc_log
+shot t6
+# 7: push the loose gutter the wrong way
+mc_reset
+wait 3
+tele -1556 3300 -340
+view -90 -20 620
+wait 1
+goto -1556 2980 -350 2
+wait 3
+mc_log
+shot t7
+# 8: lie as a puddle in the gutter gap
+mc_reset
+wait 3
+tele -1556 3300 -340
+wait 1
+down q
+wait 3
+shot t8melt
+up q
+wait 1
+mc_log
+shot t8
+# 9: sit in the middle of the cog train
+mc_reset
+wait 3
+tele -2410 3100 -80
+wait 3
+mc_log
+shot t9
+# 10: catch the matchstick latch and hang on it
+mc_reset
+wait 3
+tele -2131 2720 -300
+view 90 -20 620
+wait .5
+down e
+goto -2131 2660 -300 2
+wait 3
+up e
+mc_log
+shot t10
+# 11: walk up the chute against the grain
+mc_reset
+wait 3
+tele -900 3300 -250
+view 0 -20 620
+wait 1
+goto -200 3300 -100 4
+wait 2
+mc_log
+shot t11
+# 12: pull the bell with nothing to reset
+mc_reset
+wait 3
+tele 520 2830 -330
+wait 1
+down e
+wait 1.5
+up e
+mc_log
+shot t12
+probe mc_vmax
+quit
